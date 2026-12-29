@@ -497,43 +497,6 @@ pub(in crate::ui) const LIBRARY: Tip = Tip::new(
     },
 );
 
-#[cfg(windows)]
-pub(in crate::ui) const APP_UPDATE: Tip = Tip::new(
-    "« Vérifier » consulte GitHub sans télécharger Glisse. Si vous choisissez « Télécharger », Glisse vérifie la taille et l’empreinte SHA-256 du programme d’installation sans le lancer.",
-    |d| d.flow(&[tr("Télécharger"), "SHA-256", tr("Ouvrir le dossier")]),
-);
-
-#[cfg(unix)]
-pub(in crate::ui) const APP_UPDATE: Tip = Tip::new(
-    "Avec un dépôt GitHub associé, « Vérifier » compare les versions sans télécharger Glisse. Lisez les notes avant la mise à jour.",
-    |d| d.flow(&["GitHub", tr("Notes"), tr("Télécharger")]),
-);
-
-pub(in crate::ui) const AUTO_UPDATE: Tip = Tip::new(
-    "Laissez Glisse ouverte ou réduite pour la vérification quotidienne. Elle n’installe rien et ne concerne pas les micrologiciels.",
-    |d| {
-        let x = d.w * 0.21;
-        d.ring((x, 53.), 31., BLUE);
-        for i in 0..12 {
-            let a = TAU * f64::from(i) / 12.;
-            d.dot((x + 25. * a.cos(), 53. + 25. * a.sin()), 1.5, MUTED);
-        }
-        let angle = TAU * d.t;
-        d.line(
-            (x, 53.),
-            (x + 20. * angle.sin(), 53. - 20. * angle.cos()),
-            TEXT,
-            2.5,
-        );
-        d.line((x, 53.), (x + 11., 60.), TEXT, 2.5);
-        d.text((x, 104.), "24 h", BLUE);
-        transfer(d, (x + 48., 53.), (d.w - x - 44., 53.), MINT);
-        d.ring((d.w - x - 5., 48.), 19., MINT);
-        d.line((d.w - x + 9., 62.), (d.w - x + 25., 78.), MINT, 5.);
-        d.text((d.w - x, 104.), tr("Vérifier"), MINT);
-    },
-);
-
 pub(in crate::ui) const FIRMWARE: Tip = Tip::new(
     "La souris et le récepteur ont chacun leur version. « Vérifier chez ATK » compare ces versions au catalogue sans rien installer.",
     |d| {

@@ -185,9 +185,9 @@ pub(super) fn create(
             ));
             if crate::updates::configured() {
                 controls.append(&separator());
-                controls.append(&system::AUTO_UPDATE.option(
+                controls.append(&option(
                     tr("Vérification automatique"),
-                    tr("Une fois par jour pour Glisse. Vous décidez quand installer."),
+                    tr("Rechercher chaque jour les nouvelles versions de Glisse."),
                     &auto,
                 ));
             }

@@ -56,8 +56,7 @@ impl Studio {
         window
     }
 
-    pub(super) fn buttons_page(self: &Rc<Self>, s: &Settings) -> Box {
-        let page = column(24);
+    fn assignments(self: &Rc<Self>, s: &Settings) -> Box {
         let bindings = section(tr("Affectations"));
         let list = group();
         for (i, title) in BUTTONS[..s.model.button_count()].iter().enumerate() {
@@ -113,7 +112,14 @@ impl Studio {
             list.append(&line);
         }
         bindings.append(&list);
-        page.append(&bindings);
+        bindings
+    }
+
+    pub(super) fn buttons_page(self: &Rc<Self>, s: &Settings) -> Box {
+        let page = column(24);
+        if s.model != crate::mouse::models::X1 {
+            page.append(&self.assignments(s));
+        }
         let response = section(tr("Réponse des clics"));
         let panel = group();
         if s.model.id != [1, 63] {

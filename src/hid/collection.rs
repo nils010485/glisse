@@ -13,12 +13,12 @@ pub(super) fn identify_usb(vid: u16, pid: u16) -> Option<(u32, bool)> {
 }
 
 #[cfg(any(unix, test))]
-pub(super) fn hidraw_usb(id: &str) -> Option<(u32, bool)> {
+pub(super) fn usb_ids(id: &str) -> Option<(u16, u16)> {
     let (vid, pid) = id.strip_prefix("0003:")?.split_once(':')?;
-    identify_usb(
+    Some((
         u16::from_str_radix(vid, 16).ok()?,
         u16::from_str_radix(pid, 16).ok()?,
-    )
+    ))
 }
 
 #[cfg(any(unix, test))]
@@ -31,6 +31,14 @@ pub(super) fn hidraw_descriptor(descriptor: &[u8]) -> bool {
     ];
     descriptor.windows(report.len()).any(|w| w == report)
 }
+
+// Both the wired X1 and its 8K receiver use unnumbered 64-byte input/output
+// reports and an 8-byte feature report on FF10:01, not the Compx collection.
+#[cfg(unix)]
+pub(super) const X1_DESCRIPTOR: &[u8] = &[
+    0x06, 0x10, 0xff, 0x09, 0x01, 0xa1, 0x01, 0x15, 0x00, 0x26, 0xff, 0x00, 0x75, 0x08, 0x95, 0x40,
+    0x09, 0xf1, 0x81, 0x02, 0x09, 0xf2, 0x91, 0x00, 0x09, 0xf3, 0x95, 0x08, 0xb1, 0x00, 0xc0,
+];
 
 #[cfg(any(windows, test))]
 pub(super) fn windows_collection(usb: bool, interface: i32, page: u16, usage: u16) -> bool {
@@ -66,16 +74,28 @@ fn catalogue_matches_udev_and_rejects_unrelated_devices() {
     for &usb in RECEIVERS {
         assert!(allowed.insert(usb));
     }
+    use crate::mouse::models::{X1, X1_RECEIVER};
+    allowed.extend([X1.usb, X1_RECEIVER]);
     let mut rules = BTreeSet::new();
     for rule in include_str!("../../70-atk-a9.rules").lines() {
-        assert!(rule.contains("ATTRS{bInterfaceNumber}==\"01\""));
         let field = |key| rule.split_once(key).unwrap().1.split('"').next().unwrap();
         let vid = field("ENV{ID_VENDOR_ID}==\"");
         for pid in field("ENV{ID_MODEL_ID}==\"").split('|') {
             let usb = u32::from_str_radix(&format!("{vid}{pid}"), 16).unwrap();
             assert!(rules.insert(usb));
             let id = format!("0003:0000{vid}:0000{pid}").to_uppercase();
-            assert_eq!(hidraw_usb(&id), Some((usb, RECEIVERS.contains(&usb))));
+            let (vendor, product) = usb_ids(&id).unwrap();
+            let interface = field("ATTRS{bInterfaceNumber}==\"");
+            if usb == X1.usb || usb == X1_RECEIVER {
+                assert_eq!(interface, "02");
+                assert_eq!(identify_usb(vendor, product), None);
+            } else {
+                assert_eq!(interface, "01");
+                assert_eq!(
+                    identify_usb(vendor, product),
+                    Some((usb, RECEIVERS.contains(&usb)))
+                );
+            }
         }
     }
     assert_eq!(allowed, rules);
@@ -85,7 +105,7 @@ fn catalogue_matches_udev_and_rejects_unrelated_devices() {
         "0003:00003554:0000F400",
         "0003:00001234:00001117",
     ] {
-        assert_eq!(hidraw_usb(id), None);
+        assert_eq!(usb_ids(id).and_then(|(v, p)| identify_usb(v, p)), None);
     }
 }
 

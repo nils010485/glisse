@@ -34,10 +34,10 @@ Sauvegardez vos profils avant de continuer. Linux vérifiera la mise à jour sig
 Installer	Install	Instalar
 Installation en cours. Ne débranchez rien.	Installing. Do not unplug anything.	Instalación en curso. No desconectes nada.
 Installation terminée. Reconnectez le périphérique.	Installation complete. Reconnect the device.	Instalación completada. Vuelve a conectar el dispositivo.
-Versions stables publiées sur GitHub.	Stable releases published on GitHub.	Versiones estables publicadas en GitHub.
+Version {}	Version {}	Versión {}
 Vérifier	Check	Comprobar
-Compilation locale sans dépôt GitHub associé.	Local build with no linked GitHub repository.	Compilación local sin repositorio de GitHub asociado.
-Version locale	Local build	Versión local
+Version {} · compilation locale	Version {} · local build	Versión {} · compilación local
+Voir les versions	View releases	Ver versiones
 Mise à jour disponible · {} Mo	Update available · {} MB	Actualización disponible · {} MB
 Mettre à jour	Update	Actualizar
 Ouvrir le paquet	Open package	Abrir paquete
@@ -51,7 +51,7 @@ Fichier vérifié. Ouvrez le dossier, quittez Glisse puis lancez le programme d�
 Ouvrir le dossier	Open folder	Abrir carpeta
 Échec de la mise à jour. Vérifiez votre connexion.	Update failed. Check your connection.	Error al actualizar. Comprueba tu conexión.
 Vérification automatique	Automatic update checks	Búsqueda automática de actualizaciones
-Une fois par jour pour Glisse. Vous décidez quand installer.	Check for Glisse updates once a day. You decide when to install them.	Busca actualizaciones de Glisse una vez al día. Tú decides cuándo instalarlas.
+Rechercher chaque jour les nouvelles versions de Glisse.	Check for new versions of Glisse daily.	Buscar nuevas versiones de Glisse cada día.
 Glisse {} est disponible	Glisse {} is available	Glisse {} está disponible
 Téléchargement interrompu.	Download interrupted.	Descarga interrumpida.
 Aucune version publique pour ce matériel.	No public release for this hardware.	No hay ninguna versión pública para este dispositivo.

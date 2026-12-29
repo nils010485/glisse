@@ -130,7 +130,13 @@ impl Studio {
                         ui.appearance();
                     }
                     elapsed += 5;
-                    let delay = if ui.window().is_active() { 15 } else { 60 };
+                    let delay = if !ui.window().is_active() {
+                        60
+                    } else if ui.draft.borrow().is_none() {
+                        5
+                    } else {
+                        15
+                    };
                     if elapsed >= delay {
                         ui.check_status();
                         ui.auto_update();
@@ -264,7 +270,11 @@ impl Studio {
                     }
                     _ => false,
                 };
-                if ui.dirty() || same || (ui.draft.borrow().is_none() && result.is_err()) {
+                let unchanged_error = ui.draft.borrow().is_none()
+                    && result
+                        .as_ref()
+                        .is_err_and(|e| *ui.connection_error.borrow() == format!("{e:#}"));
+                if ui.dirty() || same || unchanged_error {
                     let stale = ui.outdated.replace(ui.dirty() && !same);
                     if (changed || stale != ui.outdated.get())
                         && (ui.page.get() == Page::Updates || ui.draft.borrow().is_none())

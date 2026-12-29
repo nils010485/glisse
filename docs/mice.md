@@ -1,5 +1,13 @@
 # ATK mouse compatibility
 
+## Blazing Sky X1 (Holtek, Linux)
+
+The X1 (`373b:10d8`) and its 8K Nano receiver (`373b:1178`) use USB interface 02, not the Compx protocol. Glisse scans for both automatically and checks the paired model before applying changes. The RPM and DEB include the access rule. Reconnect the mouse or receiver after installation.
+
+Wired readouts were captured on firmware 1.22. DPI, polling rate, lift-off distance, sensor options, debounce and sleep settings are supported experimentally. Button remapping, macros, profile switching and pairing are not supported on this variant.
+
+## Compx
+
 Glisse recognizes these Compx models from ATK HUB 3.2.38. The **A9 Pro Max** (firmware 2.01) is the only one tested on Linux hardware, for reads over USB and 2.4 GHz. Windows support has not been tested with a physical mouse. All writes and the other models have only been tested in simulation.
 
 Connect the cable and check your USB ID with `lsusb` on Linux or **Device Manager → Properties → Details → Hardware IDs** on Windows. A receiver has its own ID, so Glisse asks the paired mouse for its model (CID/MID). Run `glisse --status` to check without changing anything.

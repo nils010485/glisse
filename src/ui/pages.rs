@@ -39,7 +39,7 @@ impl Studio {
         intro.append(&dpi_tip);
         title.set_hexpand(true);
         top.append(&title);
-        if s.model.xy() {
+        if draft.original.supports_xy() {
             let link = switch(
                 draft.linked,
                 glib::clone!(

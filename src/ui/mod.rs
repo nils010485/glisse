@@ -694,7 +694,16 @@ impl Studio {
             .as_ref()
             .is_some_and(|d| d.settings.lighting.available());
         self.tab(Page::Lighting).set_visible(available);
-        if !available && self.page.get() == Page::Lighting {
+        let holtek = self
+            .draft
+            .borrow()
+            .as_ref()
+            .is_some_and(|d| d.original.device.holtek());
+        self.tab(Page::Macros).set_visible(!holtek);
+        self.tab(Page::Profiles).set_visible(!holtek);
+        if (!available && self.page.get() == Page::Lighting)
+            || (holtek && matches!(self.page.get(), Page::Macros | Page::Profiles))
+        {
             self.tab(Page::Dpi).set_active(true);
         } else {
             self.render();
@@ -778,6 +787,7 @@ impl Studio {
         title.set_halign(Align::Center);
         content.append(&title);
         let detail = label(&self.connection_error.borrow(), "subtitle");
+        detail.set_selectable(true);
         detail.set_wrap(true);
         detail.set_max_width_chars(52);
         detail.set_justify(gtk::Justification::Center);

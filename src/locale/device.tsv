@@ -162,6 +162,9 @@ Valeurs du capteur non reconnues	Unrecognized sensor values	Valores del sensor n
 Délai de veille invalide	Invalid sleep timeout	Tiempo de espera para la suspensión no válido
 Interfaces HID Linux indisponibles	Linux HID interfaces unavailable	Interfaces HID de Linux no disponibles
 Interfaces HID Windows indisponibles	Windows HID interfaces unavailable	Interfaces HID de Windows no disponibles
+Périphérique USB {} non pris en charge.	Unsupported USB device {}.	Dispositivo USB {} no compatible.
+Impossible de lire le descripteur USB {}.	Cannot read the USB descriptor for {}.	No se puede leer el descriptor USB de {}.
+USB {} détecté, mais aucune interface de configuration compatible. Essayez l’autre mode de connexion (câble ou récepteur).	USB device {} detected, but no compatible configuration interface was found. Try switching between the cable and the receiver.	Se ha detectado el dispositivo USB {}, pero no se ha encontrado una interfaz de configuración compatible. Prueba a cambiar entre el cable y el receptor.
 Branchez votre souris ATK ou son récepteur USB.	Plug in your ATK mouse or its USB receiver.	Conecta tu ratón ATK o su receptor USB.
 Accès USB refusé. Installez 70-atk-a9.rules dans /etc/udev/rules.d/, rechargez les règles puis rebranchez la souris ou le récepteur.	USB access denied. Install 70-atk-a9.rules in /etc/udev/rules.d/, reload the rules and reconnect the mouse or receiver.	Acceso USB denegado. Instala 70-atk-a9.rules en /etc/udev/rules.d/, recarga las reglas y vuelve a conectar el ratón o el receptor.
 Accès USB refusé. Rebranchez la souris ou le récepteur. Si le problème persiste, vérifiez la règle 70-atk-a9.rules.	USB access denied. Reconnect the mouse or receiver. If the problem persists, check the 70-atk-a9.rules file.	Acceso USB denegado. Vuelve a conectar el ratón o el receptor. Si el problema persiste, comprueba la regla 70-atk-a9.rules.

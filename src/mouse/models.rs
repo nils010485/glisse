@@ -140,6 +140,10 @@ const fn mouse(
     }
 }
 
+// Holtek IDs are a separate namespace from Compx CID/MID pairs.
+pub const X1: Model = mouse([1, 1], 0x373b_10d8, "X1", Paw3395, "x1", NO_ZERO);
+pub const X1_RECEIVER: u32 = 0x373b_1178;
+
 #[rustfmt::skip]
 pub const MODELS: &[Model] = &[
     mouse([2, 99], 0x373b_1157, "A9", Paw3395Se, "a9", 0),

@@ -583,6 +583,12 @@ fn interface() {
                 ui.cancel.emit_clicked();
             }
             Page::Updates => {
+                let app = find::<Box>(&ui.body, "app-update").unwrap();
+                assert!(disclosures(&app).is_empty());
+                assert_eq!(
+                    find::<gtk::LinkButton>(&app, "").is_some(),
+                    !crate::updates::configured()
+                );
                 ui.updates.showcase();
                 ui.render();
                 capture(&window, "mise-a-jour-disponible");
@@ -863,6 +869,27 @@ fn interface() {
         && !crate::preferences::directory().join("shells").exists()
     {
         check_shells(&window, &ui);
+    }
+    #[cfg(unix)]
+    {
+        ui.tab(Page::Macros).set_active(true);
+        ui.finish(Ok(Mouse::simulated_x1()));
+        assert!(ui.page.get() == Page::Dpi);
+        assert_eq!(ui.product.label(), "X1");
+        assert!(!ui.tab(Page::Macros).is_visible());
+        assert!(!ui.tab(Page::Profiles).is_visible());
+        assert_eq!(
+            find::<gtk::SpinButton>(&ui.body, "dpi").unwrap().value(),
+            800.
+        );
+        capture(&window, "x1");
+        ui.tab(Page::Buttons).set_active(true);
+        assert!(find::<Button>(&ui.body, "assign").is_none());
+        ui.tab(Page::Updates).set_active(true);
+        assert!(find::<Button>(&ui.body, "pair").is_none());
+        ui.finish(Ok(Mouse::simulated()));
+        assert!(ui.tab(Page::Macros).is_visible());
+        assert!(ui.tab(Page::Profiles).is_visible());
     }
     window.destroy();
 }

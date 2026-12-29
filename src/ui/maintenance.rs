@@ -151,12 +151,14 @@ impl Studio {
         page.append(&self.app_panel());
         let tools = section(tr("Outils de connexion"));
         let group = group();
-        group.append(&system::PAIRING.option(
-            tr("Récepteur 2,4 GHz"),
-            tr("Associez une souris à un récepteur USB de remplacement."),
-            &self.pairing_button(),
-        ));
-        group.append(&separator());
+        if !mouse.is_some_and(|m| m.device.holtek()) {
+            group.append(&system::PAIRING.option(
+                tr("Récepteur 2,4 GHz"),
+                tr("Associez une souris à un récepteur USB de remplacement."),
+                &self.pairing_button(),
+            ));
+            group.append(&separator());
+        }
         let detail = if cfg!(target_os = "linux") {
             tr(
                 "Pour les mises à jour non proposées par Linux, la récupération et la réinitialisation.",
@@ -503,10 +505,12 @@ impl Studio {
 
     fn app_panel(self: &Rc<Self>) -> Box {
         let panel = group();
+        panel.add_css_class("app-update");
         let state = self.updates.app.borrow();
         let controls = row(8);
-        let mut detail = tr("Versions stables publiées sur GitHub.").to_string();
-        let mut title = format!("Glisse  {}", env!("CARGO_PKG_VERSION"));
+        let version = env!("CARGO_PKG_VERSION");
+        let mut title = String::from("Glisse");
+        let mut detail = tf!("Version {}", version);
         let check = button(tr("Vérifier"));
         check.add_css_class("check-app");
         check.connect_clicked(glib::clone!(
@@ -516,13 +520,11 @@ impl Studio {
         ));
         match &*state {
             AppState::Idle if !updates::configured() => {
-                if cfg!(windows) {
-                    detail =
-                        tr("Les mises à jour ne sont pas configurées pour cette version.").into();
-                } else {
-                    detail = tr("Compilation locale sans dépôt GitHub associé.").into();
-                    controls.append(&label(tr("Version locale"), "detail"));
-                }
+                detail = tf!("Version {} · compilation locale", version);
+                controls.append(&gtk::LinkButton::with_label(
+                    concat!(env!("CARGO_PKG_REPOSITORY"), "/releases"),
+                    tr("Voir les versions"),
+                ));
             }
             AppState::Checking => {
                 let spin = gtk::Spinner::new();
@@ -531,7 +533,7 @@ impl Studio {
                 controls.append(&label(tr("Recherche…"), "detail"));
             }
             AppState::Available(release) => {
-                title.push_str(&format!("  →  {}", release.version));
+                title = tf!("Glisse {} est disponible", release.version);
                 detail = tf!(
                     "Mise à jour disponible · {} Mo",
                     format!("{:.1}", release.size as f64 / 1048576.).replace('.', tr(","))
@@ -619,12 +621,9 @@ impl Studio {
                 controls.append(&check);
             }
         }
-        panel.append(&system::APP_UPDATE.leading_option(
-            &title,
-            &detail,
-            &controls,
-            &art::artwork(include_bytes!("../../assets/mark.svg"), 38),
-        ));
+        let app = option(&title, &detail, &controls);
+        app.prepend(&art::artwork(include_bytes!("../../assets/mark.svg"), 38));
+        panel.append(&app);
         if updates::configured() {
             let auto = switch(
                 self.prefs.get().auto_updates,
@@ -638,9 +637,9 @@ impl Studio {
                 ),
             );
             panel.append(&separator());
-            panel.append(&system::AUTO_UPDATE.option(
+            panel.append(&option(
                 tr("Vérification automatique"),
-                tr("Une fois par jour pour Glisse. Vous décidez quand installer."),
+                tr("Rechercher chaque jour les nouvelles versions de Glisse."),
                 &auto,
             ));
         }

@@ -1,6 +1,6 @@
 [package]
 name = "glisse"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.92"
 description = "Glisse — ATK mouse configuration for Linux and Windows"
@@ -20,7 +20,7 @@ semver = "1.0.28"
 
 [target.'cfg(unix)'.dependencies]
 ksni = { version = "0.4", features = ["blocking"] }
-nix = { version = "0.31", features = ["poll"] }
+nix = { version = "0.31", features = ["ioctl", "poll"] }
 
 [target.'cfg(windows)'.dependencies]
 hidapi = { version = "2.6.5", default-features = false, features = ["windows-native"] }

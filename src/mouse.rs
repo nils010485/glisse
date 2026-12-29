@@ -7,6 +7,8 @@ use crate::i18n::tr;
 pub mod actions;
 mod advanced;
 mod dpi;
+#[cfg(unix)]
+pub(crate) mod holtek;
 pub mod lighting;
 pub mod models;
 pub mod pairing;
@@ -187,10 +189,7 @@ impl Mouse {
     pub fn load() -> Result<Self> {
         let mut first_error = None;
         for device in Device::detect()? {
-            match device
-                .open()
-                .and_then(|mut bus| Self::read(&mut bus, &device))
-            {
+            match Self::read_device(&device) {
                 Ok(mouse) => return Ok(mouse),
                 Err(error) => {
                     first_error.get_or_insert(error);
@@ -198,6 +197,27 @@ impl Mouse {
             }
         }
         Err(first_error.expect("detect returns at least one device"))
+    }
+
+    fn read_device(device: &Device) -> Result<Self> {
+        #[cfg(unix)]
+        if device.holtek() {
+            return holtek::read(&mut device.open_holtek()?, device);
+        }
+        Self::read(&mut device.open()?, device)
+    }
+
+    pub fn supports_xy(&self) -> bool {
+        if self.device.holtek() {
+            let link = self.receiver_firmware.as_deref().unwrap_or(&self.firmware);
+            let minimum = if self.device.wireless {
+                (1, 5)
+            } else {
+                (1, 20)
+            };
+            return models::version(link).is_some_and(|v| v >= minimum);
+        }
+        self.settings.model.xy()
     }
 
     fn status(bus: &mut impl Bus, device: &Device) -> Result<Status> {
@@ -240,6 +260,9 @@ impl Mouse {
     pub fn live(&self) -> Result<Option<Self>> {
         if self.device.wireless && Device::detect()?.iter().any(|d| !d.wireless) {
             return Ok(None);
+        }
+        if self.device.holtek() {
+            return Self::read_device(&self.device).map(Some);
         }
         let mut bus = self.device.open()?;
         self.read_live(&mut bus)
@@ -305,12 +328,18 @@ impl Mouse {
     }
 
     pub fn apply(&self, desired: &Settings) -> Result<Self> {
+        #[cfg(unix)]
+        if self.device.holtek() {
+            return holtek::apply(&mut self.device.open_holtek()?, self, desired);
+        }
         let mut bus = self.device.open()?;
         self.update(&mut bus, desired)
     }
 
     pub fn can_cycle_profile(&self) -> bool {
-        self.settings.model.advanced(&self.firmware) && self.profile < PROFILE_COUNT
+        !self.device.holtek()
+            && self.settings.model.advanced(&self.firmware)
+            && self.profile < PROFILE_COUNT
     }
 
     pub fn select_profile(&self, index: u8) -> Result<Self> {

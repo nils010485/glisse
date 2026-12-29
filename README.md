@@ -9,6 +9,7 @@ Built in Rust, Glisse brings DPI settings, button mapping and battery status tog
 
 ## Supported mice
 
+- **ATK Blazing Sky X1** — experimental [Linux support](docs/mice.md#blazing-sky-x1-holtek-linux) over USB and with the 8K Nano receiver.
 - **ATK A9 Pro Max** — settings read over USB and 2.4 GHz on Linux hardware.
 - [Supported A9, F1, X1, Z1, U2, Y9 and other models](docs/mice.md).
 

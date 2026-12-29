@@ -54,7 +54,25 @@ impl Device {
         Ok(())
     }
 
+    pub fn holtek(&self) -> bool {
+        use crate::mouse::models::{X1, X1_RECEIVER};
+        self.usb == X1.usb || self.usb == X1_RECEIVER
+    }
+
+    #[cfg(unix)]
+    pub(crate) fn open_holtek(&self) -> Result<std::fs::File> {
+        ensure!(
+            self.holtek(),
+            tr("La souris ne correspond pas à l’identifiant USB.")
+        );
+        platform::open(self)
+    }
+
     pub fn open(&self) -> Result<impl Bus> {
+        ensure!(
+            !self.holtek(),
+            tr("La souris ne correspond pas à l’identifiant USB.")
+        );
         Ok(Port(platform::open(self)?))
     }
 }
