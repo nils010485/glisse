@@ -505,7 +505,7 @@ impl Studio {
         self.nav.set_sensitive(!busy);
         self.guide.set_sensitive(!busy);
         self.shell
-            .set_visible(!self.outdated.get() && self.draft.borrow().is_some());
+            .set_visible(!self.outdated.get() && self.shell.popover().is_some());
         self.shell.set_sensitive(!busy);
         self.cancel.set_sensitive(!busy && dirty);
         self.apply

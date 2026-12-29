@@ -18,7 +18,34 @@ Couleur de la coque : {}	Shell color: {}	Color de la carcasa: {}
 Noir	Black	Negro
 Blanc	White	Blanco
 Rose	Rose	Rosa
-Illustration uniquement. Glisse mémorise ce choix pour ce modèle sans modifier l’éclairage RVB.	Illustration only. Glisse remembers your choice for this model without changing RGB lighting.	Solo para la ilustración. Glisse guarda tu elección para este modelo sin cambiar la iluminación RGB.
+Violet métallisé	Metallic purple	Morado metálico
+Rouge métallisé	Metallic red	Rojo metálico
+Argent métallisé	Metallic silver	Plata metálica
+Orange	Orange	Naranja
+Blanc ombré	Shadow white	Blanco sombra
+Argent flamboyant	Blaze silver	Plata intensa
+Orange couchant	Sunset orange	Naranja ocaso
+Bleu perlé	Pearl blue	Azul perla
+Rose corail	Coral pink	Rosa coral
+Rose pétale	Petal pink	Rosa pétalo
+Vert lac	Lake green	Verde lago
+Vert citron	Lime green	Verde lima
+Gris	Gray	Gris
+Sable	Sand	Arena
+Bleu ardoise	Slate blue	Azul pizarra
+Bordeaux	Burgundy	Burdeos
+Violet nuit	Night purple	Morado noche
+Jaune	Yellow	Amarillo
+Blanc givré	Frosted white	Blanco escarchado
+Noir givré	Frosted black	Negro escarchado
+Violet givré	Frosted purple	Morado escarchado
+Rouge givré	Frosted red	Rojo escarchado
+Vert givré	Frosted green	Verde escarchado
+Bleu glacier	Frosted ice	Azul glaciar
+Orange givré	Frosted orange	Naranja escarchado
+Noir et or	Black and gold	Negro y oro
+Blanc et or	White and gold	Blanco y oro
+Illustration uniquement. L’éclairage reste inchangé.	Illustration only. Lighting stays the same.	Solo para la ilustración. La iluminación no cambia.
 Couleur de coque illisible : {e}	Could not read the shell color: {e}	No se pudo leer el color de la carcasa: {e}
 Afficher le schéma	Show diagram	Mostrar esquema
 Masquer le schéma	Hide diagram	Ocultar esquema

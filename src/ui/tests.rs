@@ -116,39 +116,58 @@ fn check_map(dialog: &gtk::Window, count: usize) {
 }
 
 fn check_shells(window: &gtk::ApplicationWindow, ui: &Rc<Studio>) {
-    use shell::Color::{Black, Rose, White};
+    use shell::Color::{Rose, White};
 
-    let swatch = |color: shell::Color| {
-        find::<gtk::Image>(&ui.shell.popover().unwrap(), color.name())
-            .unwrap()
-            .ancestor(gtk::ToggleButton::static_type())
-            .unwrap()
-            .downcast::<gtk::ToggleButton>()
+    let swatch = |name: &str| {
+        let grid = find::<gtk::Grid>(&ui.shell.popover().unwrap(), "").unwrap();
+        grid.observe_children()
+            .iter::<glib::Object>()
+            .map(|w| w.unwrap().downcast::<gtk::ToggleButton>().unwrap())
+            .find(|pick| find::<Label>(pick, "").unwrap().label() == name)
             .unwrap()
     };
     ui.tab(Page::Dpi).set_active(true);
     ui.finish(Ok(Mouse::simulated()));
-    assert!(ui.shell.is_visible() && swatch(Black).is_active());
+    assert!(ui.shell.is_visible() && swatch("Noir").is_active());
     ui.shell.popup();
     capture(window, "shell-black");
     let popover = ui.shell.popover().unwrap();
     assert!(popover.is_mapped());
     snapshot(&popover, "shell-picker");
-    swatch(Rose).emit_clicked();
+    swatch("Rose").emit_clicked();
     assert_eq!(ui.illustration.color(), Rose);
-    assert!(swatch(Rose).is_active() && !ui.dirty());
+    assert!(swatch("Rose").is_active() && !ui.dirty());
     capture(window, "shell-rose");
     ui.finish(Ok(Mouse::simulated_model([2, 85], 3)));
     assert_eq!(ui.connection.label(), tr("USB filaire"));
-    assert!(swatch(Rose).is_active());
+    assert!(swatch("Rose").is_active());
     ui.finish(Ok(Mouse::simulated_model([2, 88], 0)));
-    assert!(swatch(Black).is_active());
+    assert_eq!(ui.illustration.color(), White);
+    assert!(!ui.shell.is_visible());
+    #[cfg(unix)]
+    {
+        use shell::Color::{Black, MetalPurple, MetalRed};
+
+        ui.finish(Ok(Mouse::simulated_x1()));
+        assert_eq!(ui.illustration.color(), Black);
+        ui.shell.popup();
+        swatch("Violet métallisé").emit_clicked();
+        assert_eq!(ui.illustration.color(), MetalPurple);
+        ui.shell.popup();
+        capture(window, "shell-x1-purple");
+        snapshot(&ui.shell.popover().unwrap(), "shell-x1-picker");
+        swatch("Rouge métallisé").emit_clicked();
+        assert_eq!(ui.illustration.color(), MetalRed);
+        capture(window, "shell-x1-red");
+        ui.finish(Ok(Mouse::simulated_x1()));
+        assert!(swatch("Rouge métallisé").is_active() && !ui.dirty());
+    }
     ui.finish(Ok(Mouse::simulated_model([2, 40], 5)));
-    assert!(swatch(Black).is_active());
+    assert!(swatch("Noir").is_active());
     ui.tab(Page::Buttons).set_active(true);
     ui.illustration.point_to(Some(4));
     ui.shell.popup();
-    swatch(White).emit_clicked();
+    swatch("Blanc").emit_clicked();
     assert_eq!(ui.illustration.color(), White);
     assert!(!ui.dirty());
     capture(window, "shell-z1");
@@ -179,7 +198,7 @@ fn check_shells(window: &gtk::ApplicationWindow, ui: &Rc<Studio>) {
     ui.tab(Page::Lighting).set_active(true);
     let settings = ui.draft.borrow().as_ref().unwrap().settings.clone();
     ui.shell.popup();
-    swatch(White).emit_clicked();
+    swatch("Blanc").emit_clicked();
     capture(window, "shell-white-compact");
     assert!(window.height() <= 660 && ui.shell.is_mapped());
     assert_eq!(ui.draft.borrow().as_ref().unwrap().settings, settings);

@@ -6,7 +6,7 @@ Click a setting’s name or chevron to see an illustrated explanation. The contr
 
 ## Mouse and receiver
 
-The sidebar and button guide use an illustration of the detected model family. Glisse cannot reliably read the physical shell color. Use the swatches next to the mouse to choose black, white or pink. Glisse remembers your choice locally by model ID, across wired and wireless connections. This does not change the LEDs or write to the mouse.
+The sidebar and button guide use an illustration of the detected model family. Glisse cannot reliably read the physical shell color. The swatches next to the mouse reflect the finishes listed for its hardware revision in ATK HUB and the ATK Store. For example, the [original X1](https://www.atk.store/products/atk-blazing-sky-x1-series-wireless-mouse) comes in black, white, metallic purple and metallic red, while the [X1 2.0](https://www.atk.store/products/atk-blazing-sky-x1-v2-series-esports-wireless-mouse) has different finishes by edition. Colors are approximate; special editions use their base color. Models with a single finish have no picker. Glisse remembers your choice locally by model ID, across wired and wireless connections. This does not change the LEDs or write to the mouse.
 
 | Page | Controls, when supported |
 | --- | --- |

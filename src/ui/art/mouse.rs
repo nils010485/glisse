@@ -69,6 +69,11 @@ pub(super) struct MouseArt {
 
 impl MouseArt {
     pub fn new(shape: Shape, color: Color) -> Self {
+        let [light, base, shade, rim] = color.tones();
+        let metallic = matches!(
+            color,
+            Color::MetalPurple | Color::MetalRed | Color::Silver | Color::Blaze
+        );
         let svg = format!(
             include_str!("../../../assets/mouse.svg"),
             outline = shape.outline,
@@ -76,7 +81,15 @@ impl MouseArt {
             axis = shape.axis,
             front = shape.front,
             rear = shape.rear,
-            finish = color.name(),
+            light = light,
+            base = base,
+            shade = shade,
+            rim = rim,
+            sheen = if metallic { "1" } else { "0" },
+            mark = match color {
+                Color::BlackGold | Color::WhiteGold | Color::MetalPurple => "e9c47d",
+                _ => "0a1124",
+            },
         );
         Self {
             surface: raster(svg),

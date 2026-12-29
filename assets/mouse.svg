@@ -21,12 +21,9 @@
   <path id="arch" d="M-228 -4H-31V168Q-31 189 -3 192V289Q-3 301 -14 302C-93 306 -130 326 -164 329L-228 332Z"/>
   <path id="sweep" d="M-228 -4H-31V168Q-31 189 -3 192V318Q-3 325 -10 324L-128 297Q-145 293 -155 270L-228 181Z"/>
 
-  <radialGradient id="palm-black" cx=".36" cy=".63" r=".6" gradientTransform="translate(0 .19) scale(1 .69)"><stop stop-color="#616b82"/><stop offset=".48" stop-color="#323a4f"/><stop offset=".8" stop-color="#171d2d"/><stop offset="1" stop-color="#070c17"/></radialGradient>
-  <radialGradient id="palm-white" href="#palm-black"><stop stop-color="#fff"/><stop offset=".5" stop-color="#edf1f9"/><stop offset=".8" stop-color="#c6d0e0"/><stop offset="1" stop-color="#8292ac"/></radialGradient>
-  <radialGradient id="palm-rose" href="#palm-black"><stop stop-color="#ffe3ec"/><stop offset=".5" stop-color="#ffafcb"/><stop offset=".8" stop-color="#e480a7"/><stop offset="1" stop-color="#974e7a"/></radialGradient>
-  <linearGradient id="key-black"><stop stop-color="#151e31"/><stop offset=".23" stop-color="#65718b"/><stop offset=".46" stop-color="#50586b"/><stop offset="1" stop-color="#2e3546"/></linearGradient>
-  <linearGradient id="key-white"><stop stop-color="#8d9db9"/><stop offset=".22" stop-color="#f3f6ff"/><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#e9eef8"/></linearGradient>
-  <linearGradient id="key-rose"><stop stop-color="#984a74"/><stop offset=".22" stop-color="#ffc4d8"/><stop offset=".4" stop-color="#ffd4e1"/><stop offset="1" stop-color="#ffaecb"/></linearGradient>
+  <radialGradient id="palm" cx=".36" cy=".63" r=".6" gradientTransform="translate(0 .19) scale(1 .69)"><stop stop-color="#{light}"/><stop offset=".48" stop-color="#{base}"/><stop offset=".8" stop-color="#{shade}"/><stop offset="1" stop-color="#{rim}"/></radialGradient>
+  <linearGradient id="key"><stop stop-color="#{rim}"/><stop offset=".23" stop-color="#{light}"/><stop offset=".46" stop-color="#{base}"/><stop offset="1" stop-color="#{shade}"/></linearGradient>
+  <linearGradient id="sheen" x2="1" y2=".24"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".22" stop-color="#fff" stop-opacity=".24"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset=".72" stop-color="#000" stop-opacity=".32"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>
   <linearGradient id="rim" x2=".5" y2="1"><stop stop-color="#dcecff"/><stop offset=".29" stop-color="#6689ca"/><stop offset=".64" stop-color="#121b30"/><stop offset="1" stop-color="#5896ff"/></linearGradient>
   <linearGradient id="lip" x2=".12" y2="1"><stop stop-color="#dbe9ff" stop-opacity=".6"/><stop offset=".22" stop-color="#192540" stop-opacity=".32"/><stop offset=".78" stop-color="#0c1327" stop-opacity=".51"/><stop offset="1" stop-color="#1d3982" stop-opacity=".44"/></linearGradient>
   <linearGradient id="shade" x2=".19" y2="1"><stop stop-color="#cce1ff" stop-opacity=".24"/><stop offset=".32" stop-color="#cde3ff" stop-opacity=".03"/><stop offset=".78" stop-color="#151f39" stop-opacity=".04"/><stop offset="1" stop-color="#0c1123" stop-opacity=".32"/></linearGradient>
@@ -38,11 +35,11 @@
   <pattern id="grip" width="34" height="7" patternUnits="userSpaceOnUse"><path d="M0 1h34" stroke="#05070b" stroke-width="3"/><path d="M0 3h34" stroke="#919cb6" stroke-opacity=".42"/></pattern>
   <path id="thumb" d="M-8 -32Q-8 -41 7 -45L10 34Q8 44 -6 45Z" fill="url(#metal)" stroke="#0b1020" stroke-width="3"/>
   <g id="plate">
-   <use href="#{split}" fill="url(#key-{finish})" stroke="#101524" stroke-width="6" stroke-linejoin="round"/>
+   <use href="#{split}" fill="url(#key)" stroke="#101524" stroke-width="6" stroke-linejoin="round"/>
    <use href="#{split}" fill="url(#shade)"/>
   </g>
  </defs>
- <use href="#{outline}" fill="url(#palm-{finish})"/>
+ <use href="#{outline}" fill="url(#palm)"/>
  <g clip-path="url(#edge)">
   <use href="#{outline}" fill="url(#bounce)"/>
   <g transform="translate({axis} 0)">
@@ -58,10 +55,11 @@
    <ellipse cy="42" rx="49" ry="34" fill="url(#led)"/>
    <rect x="-12" y="38" width="24" height="6" rx="3" fill="#b9efff"/>
   </g>
+  <use href="#{outline}" fill="url(#sheen)" opacity="{sheen}"/>
   <use href="#{outline}" stroke="url(#lip)" stroke-width="18" fill="none"/>
  </g>
  <use href="#{outline}" stroke="url(#rim)" stroke-width="4" fill="none"/>
  <use href="#thumb" transform="translate({front} 262) rotate(-4)"/>
  <use href="#thumb" transform="translate({rear} 363) rotate(4)"/>
- <g fill="#0a1124" fill-opacity=".63" transform="translate(162 548) skewX(-23)"><rect width="12" height="36" rx="4"/><rect x="20" y="-12" width="12" height="48" rx="4"/><rect x="40" y="-24" width="12" height="60" rx="4"/></g>
+ <g fill="#{mark}" fill-opacity=".86" transform="translate(162 548) skewX(-23)"><rect width="12" height="36" rx="4"/><rect x="20" y="-12" width="12" height="48" rx="4"/><rect x="40" y="-24" width="12" height="60" rx="4"/></g>
 </svg>
