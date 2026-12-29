@@ -1,0 +1,45 @@
+Éclairage	Lighting	Iluminación
+Réponse d’éclairage invalide.	Invalid lighting response.	Respuesta de iluminación no válida.
+Éclairage DPI invalide.	Invalid DPI lighting.	Iluminación de DPI no válida.
+Éclairage du récepteur invalide.	Invalid receiver lighting.	Iluminación del receptor no válida.
+Éclairage du récepteur non confirmé.	Receiver lighting was not confirmed.	No se confirmó la iluminación del receptor.
+Éclairage incompatible avec le périphérique lu.	Lighting does not match the connected device.	La iluminación no es compatible con el dispositivo conectado.
+Corail	Coral	Coral
+Ambre	Amber	Ámbar
+Menthe	Mint	Menta
+Lagon	Lagoon	Laguna
+Azur	Azure	Azul
+Iris	Iris	Iris
+Pivoine	Peony	Peonía
+Glace	Ice	Hielo
+Couleur précise	Exact color	Color preciso
+Saisissez un code hexadécimal, par exemple #2A71FF.	Enter a hex code, such as #2A71FF.	Introduce un código hexadecimal, como #2A71FF.
+Choisir une couleur	Choose a color	Elegir un color
+Couleurs des paliers	Stage colors	Colores de los niveles
+Choisissez un palier à colorer sans changer les DPI actifs.	Choose a stage to color without changing the active DPI.	Elige el color de un nivel sin cambiar los DPI activos.
+Repère enregistré dans le profil, sans effet lumineux DPI réglable.	Colors identify stages in the profile. There is no adjustable DPI light.	Los colores identifican los niveles del perfil. No hay luz de DPI ajustable.
+Aucune couleur lisible pour les paliers actifs.	No readable colors for the current stages.	No se pudieron leer los colores de los niveles actuales.
+Éteint	Off	Apagado
+Fixe	Steady	Fijo
+Respiration	Breathing	Respiración
+Voyant DPI	DPI indicator	Indicador de DPI
+La couleur du palier actif reste fixe ou varie en intensité.	The active stage color stays steady or gently pulses.	El color del nivel activo se mantiene fijo o pulsa suavemente.
+Éclairage du récepteur	Receiver lighting	Iluminación del receptor
+Ce réglage est commun à tous les profils et ne s’exporte pas.	Shared by all profiles and excluded from exports.	Se comparte entre todos los perfiles y no se exporta.
+Le voyant indique la fréquence à la connexion, le niveau de charge ou seulement une batterie faible.	Show the polling rate at connection, the charge level, or only a low battery warning.	Indica la frecuencia al conectar, el nivel de carga o solo la alerta de batería baja.
+Flux de couleurs	Color flow	Flujo de color
+Néon	Neon	Neón
+Respiration multicolore	Multicolor breathing	Respiración multicolor
+Multicolore fixe	Steady multicolor	Multicolor fijo
+Veille du voyant	Light timeout	Apagado del indicador
+Délai avant l’extinction du récepteur au repos.	How long the receiver light stays on when idle.	Tiempo que permanece encendida la luz del receptor en reposo.
+Aperçu de la couleur	Color preview	Vista previa del color
+Douce	Soft	Suave
+Moyenne	Medium	Media
+Intense	Bright	Intensa
+Luminosité	Brightness	Brillo
+Règle l’intensité du voyant.	Adjust how brightly the indicator shines.	Ajusta la intensidad del indicador.
+Lente	Slow	Lenta
+Rapide	Fast	Rápida
+Vitesse	Speed	Velocidad
+Règle le rythme de l’effet lumineux.	Set the pace of the lighting effect.	Ajusta el ritmo del efecto de luz.

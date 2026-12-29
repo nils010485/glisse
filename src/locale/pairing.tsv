@@ -1,0 +1,37 @@
+Débranchez le câble USB de toutes les souris ATK.	Disconnect the USB cable from every ATK mouse.	Desconecta el cable USB de todos los ratones ATK.
+Branchez un seul récepteur USB compatible.	Plug in exactly one compatible USB receiver.	Conecta un solo receptor USB compatible.
+Récepteur USB non reconnu.	USB receiver not recognized.	Receptor USB no reconocido.
+Le récepteur n’a pas répondu.	The receiver did not respond.	El receptor no ha respondido.
+Réponse d’appairage invalide.	Invalid pairing response.	Respuesta de emparejamiento no válida.
+Suivi de l’appairage arrêté.	Pairing monitoring stopped.	Se ha detenido el seguimiento del emparejamiento.
+Délai d’appairage écoulé.	Pairing timed out.	Se ha agotado el tiempo de emparejamiento.
+Le récepteur USB a changé. Vérifiez la connexion.	The USB receiver changed. Check the connection.	El receptor USB ha cambiado. Comprueba la conexión.
+État d’appairage inconnu ({}).	Unknown pairing status ({}).	Estado de emparejamiento desconocido ({}).
+Appairage non confirmé. Impossible de relire la souris.	Pairing not confirmed. Could not read the mouse settings back.	Emparejamiento sin confirmar. No se han podido volver a leer los ajustes del ratón.
+Appairer une souris…	Pair a mouse…	Emparejar un ratón…
+Appliquez ou annulez vos modifications avant l’appairage.	Apply or discard your changes before pairing.	Aplica o descarta los cambios antes de emparejar.
+Attendez la fin de l’opération avant l’appairage.	Wait for the current operation to finish before pairing.	Espera a que termine la operación en curso antes de emparejar.
+Appairer avec le récepteur {} ?	Pair with receiver {}?	¿Emparejar con el receptor {}?
+La souris précédente risque de ne plus fonctionner avec ce récepteur. Le modèle ne sera pas modifié.\n\nLa recherche dure jusqu’à 60 secondes. Arrêter le suivi ne l’interrompt pas sur le récepteur.	The previous mouse may lose its link to this receiver. The model will not be changed.\n\nThe search lasts up to 60 seconds. Stopping monitoring does not stop the receiver from pairing.	El ratón anterior podría quedar desvinculado de este receptor. No se cambiará el modelo.\n\nLa búsqueda dura hasta 60 segundos. Detener el seguimiento no interrumpe el emparejamiento en el receptor.
+Démarrer l’appairage	Start pairing	Iniciar emparejamiento
+Appairage sans fil	Wireless pairing	Emparejamiento inalámbrico
+Préparez la connexion	Prepare the connection	Prepara la conexión
+Un seul récepteur USB	One USB receiver	Un solo receptor USB
+Branchez le récepteur à utiliser et débranchez les autres.	Plug in the receiver you want to use and unplug the others.	Conecta el receptor que quieras usar y desconecta los demás.
+Souris en mode 2,4 GHz	Mouse in 2.4 GHz mode	Ratón en modo de 2,4 GHz
+Débranchez le câble de la souris. Allumez-la près du récepteur et attendez le signal pour appuyer sur les trois boutons.	Unplug the mouse cable. Turn the mouse on near the receiver and wait for the prompt to press all three buttons.	Desconecta el cable del ratón. Enciéndelo cerca del receptor y espera la indicación para pulsar los tres botones.
+Recherche du récepteur…	Looking for the receiver…	Buscando el receptor…
+Récepteur détecté · {}	Receiver detected · {}	Receptor detectado · {}
+Recherche du récepteur interrompue.	Receiver search interrupted.	Se ha interrumpido la búsqueda del receptor.
+Activation du récepteur…	Activating the receiver…	Activando el receptor…
+Maintenez les trois boutons enfoncés ensemble jusqu’à ce que le voyant de la souris clignote, puis relâchez-les.	Hold all three buttons down together until the mouse light flashes, then release them.	Mantén pulsados los tres botones a la vez hasta que parpadee la luz del ratón y luego suéltalos.
+Arrêter le suivi	Stop monitoring	Detener seguimiento
+Appuyez maintenant sur les trois boutons	Press all three buttons now	Pulsa ahora los tres botones
+Temps restant : {} s	Time left: {} s	Tiempo restante: {} s
+En attente du récepteur…	Waiting for the receiver…	Esperando al receptor…
+Relâchez les boutons	Release the buttons	Suelta los botones
+Gardez la souris allumée et le récepteur branché.	Keep the mouse on and the receiver plugged in.	Mantén el ratón encendido y el receptor conectado.
+Vérification de la souris…	Checking the mouse…	Comprobando el ratón…
+Appairage interrompu.	Pairing interrupted.	Se ha interrumpido el emparejamiento.
+Souris appairée : {}	Mouse paired: {}	Ratón emparejado: {}
+Suivi arrêté. Le récepteur peut encore s’appairer.	Monitoring stopped. The receiver may still pair.	Seguimiento detenido. El receptor aún puede emparejarse.

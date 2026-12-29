@@ -1,0 +1,76 @@
+Mises à jour	Updates	Actualizaciones
+Guide	Guide	Guía
+Comprendre cette page	About this page	Acerca de esta página
+Sans filtre	Unfiltered	Sin filtro
+Lissé	Smoothed	Suavizado
+Micrologiciels	Firmware	Firmware
+Récepteur 2,4 GHz	2.4 GHz receiver	Receptor de 2,4 GHz
+Notes	Notes	Notas
+Voir sur GitHub ↗	View on GitHub ↗	Ver en GitHub ↗
+Connectez une souris pour consulter les versions installées.	Connect a mouse to see the installed versions.	Conecta un ratón para ver las versiones instaladas.
+Outils de connexion	Connection tools	Herramientas de conexión
+Associez une souris à un récepteur USB de remplacement.	Pair a mouse with a replacement USB receiver.	Empareja un ratón con un receptor USB de repuesto.
+Outil officiel ATK	Official ATK tool	Herramienta oficial de ATK
+Pour les mises à jour non proposées par Linux, la récupération et la réinitialisation.	For recovery, resets and updates not available through Linux.	Para recuperar o restablecer el dispositivo e instalar actualizaciones que Linux no ofrece.
+Utilisez ATK HUB pour les mises à jour de micrologiciels, la récupération et la réinitialisation.	Use ATK HUB for firmware updates, recovery and resets.	Usa ATK HUB para actualizar el firmware, recuperar el dispositivo o restablecerlo.
+Vérifier chez ATK	Check ATK catalog	Consultar catálogo de ATK
+Seuls les identifiants du modèle sont envoyés à ATK.	Only model IDs are sent to ATK.	Solo se envían a ATK los identificadores del modelo.
+Récepteur USB	USB receiver	Receptor USB
+Installer…	Install…	Instalar…
+À jour	Up to date	Al día
+Dernière version publiée par ATK.	Latest release from ATK.	Última versión publicada por ATK.
+Version installée plus récente que le catalogue ATK.	The installed version is newer than the one in the ATK catalog.	La versión instalada es más reciente que la del catálogo de ATK.
+Version ATK : {}. Version installée inconnue.	ATK version: {}. Installed version unknown.	Versión de ATK: {}. Se desconoce la versión instalada.
+Version {} disponible. Mettez à jour la souris et le récepteur ensemble.	Version {} available. Update the mouse and receiver together.	Versión {} disponible. Actualiza el ratón y el receptor a la vez.
+Version {} disponible via fwupd.	Version {} available via fwupd.	Versión {} disponible a través de fwupd.
+Version {} disponible dans l’outil officiel.	Version {} available in the official tool.	Versión {} disponible en la herramienta oficial.
+Catalogue ATK indisponible. Réessayez plus tard.	ATK catalog unavailable. Try again later.	El catálogo de ATK no está disponible. Inténtalo más tarde.
+Attendez la fin de l’opération.	Wait for the operation to finish.	Espera a que termine la operación.
+Glisse a mis la connexion en pause	Glisse has paused the connection	Glisse ha pausado la conexión
+Utilisez ATK HUB dans un navigateur compatible WebHID. Pour la souris, branchez le câble USB. Fermez ATK HUB avant de reprendre.	Use ATK HUB in a browser that supports WebHID. To work with the mouse, connect its USB cable. Close ATK HUB before resuming.	Usa ATK HUB en un navegador compatible con WebHID. Para configurar el ratón, conecta su cable USB. Cierra ATK HUB antes de continuar.
+Reprendre et relire	Resume and reload settings	Reanudar y recargar ajustes
+Installer le micrologiciel {} ?	Install firmware {}?	¿Instalar el firmware {}?
+Sauvegardez vos profils avant de continuer. Linux vérifiera la mise à jour signée. Ne débranchez pas le périphérique et ne mettez pas l’ordinateur en veille.	Back up your profiles before continuing. Linux will verify the signed update. Do not unplug the device or put the computer to sleep.	Haz una copia de seguridad de tus perfiles antes de continuar. Linux verificará la actualización firmada. No desconectes el dispositivo ni suspendas el equipo.
+Installer	Install	Instalar
+Installation en cours. Ne débranchez rien.	Installing. Do not unplug anything.	Instalación en curso. No desconectes nada.
+Installation terminée. Reconnectez le périphérique.	Installation complete. Reconnect the device.	Instalación completada. Vuelve a conectar el dispositivo.
+Versions stables publiées sur GitHub.	Stable releases published on GitHub.	Versiones estables publicadas en GitHub.
+Vérifier	Check	Comprobar
+Compilation locale sans dépôt GitHub associé.	Local build with no linked GitHub repository.	Compilación local sin repositorio de GitHub asociado.
+Version locale	Local build	Versión local
+Mise à jour disponible · {} Mo	Update available · {} MB	Actualización disponible · {} MB
+Mettre à jour	Update	Actualizar
+Ouvrir le paquet	Open package	Abrir paquete
+Télécharger	Download	Descargar
+Téléchargement et vérification SHA-256…	Downloading and verifying the SHA-256 checksum…	Descargando y verificando la huella SHA-256…
+Mise à jour installée. Quittez puis rouvrez Glisse.	Update installed. Quit and reopen Glisse.	Actualización instalada. Sal de Glisse y vuelve a abrirla.
+AppImage vérifiée et prête à utiliser.	AppImage verified and ready to use.	AppImage verificada y lista para usar.
+Paquet vérifié. Terminez dans l’installateur du système.	Package verified. Finish in the system installer.	Paquete verificado. Completa el proceso en el instalador del sistema.
+Afficher le fichier	Show file	Mostrar archivo
+Fichier vérifié. Ouvrez le dossier, quittez Glisse puis lancez le programme d’installation.	File verified. Open the folder, quit Glisse, then run the installer.	Archivo verificado. Abre la carpeta, sal de Glisse y ejecuta el instalador.
+Ouvrir le dossier	Open folder	Abrir carpeta
+Échec de la mise à jour. Vérifiez votre connexion.	Update failed. Check your connection.	Error al actualizar. Comprueba tu conexión.
+Vérification automatique	Automatic update checks	Búsqueda automática de actualizaciones
+Une fois par jour pour Glisse. Vous décidez quand installer.	Check for Glisse updates once a day. You decide when to install them.	Busca actualizaciones de Glisse una vez al día. Tú decides cuándo instalarlas.
+Glisse {} est disponible	Glisse {} is available	Glisse {} está disponible
+Téléchargement interrompu.	Download interrupted.	Descarga interrumpida.
+Aucune version publique pour ce matériel.	No public release for this hardware.	No hay ninguna versión pública para este dispositivo.
+Rechargez la souris à 50 % avant la mise à jour.	Charge the mouse to at least 50% before updating.	Carga el ratón al menos al 50 % antes de actualizar.
+Mise à jour signée indisponible.	No signed update available.	No hay ninguna actualización firmada disponible.
+Installation interrompue par fwupd. Vérifiez la connexion et les autorisations.	fwupd stopped the installation. Check the connection and permissions.	fwupd ha interrumpido la instalación. Comprueba la conexión y los permisos.
+Lecture du capteur à 13 000 images/s, sans changer la fréquence USB.	The sensor scans at 13,000 frames per second without changing the USB polling rate.	El sensor captura 13 000 imágenes por segundo sin cambiar la tasa de sondeo USB.
+Changer la fréquence	Change polling rate	Cambiar la tasa de sondeo
+Rotation rapide	Quick turn	Giro rápido
+Rotation rapide indisponible.	Quick turn is unavailable.	El giro rápido no está disponible.
+Une seule touche peut déclencher une rotation rapide.	Only one button can trigger a quick turn.	Solo un botón puede activar el giro rápido.
+Paramètres de rotation rapide invalides.	Invalid quick turn settings.	Los ajustes del giro rápido no son válidos.
+Direction	Direction	Dirección
+Vers la gauche	Left	Hacia la izquierda
+Vers la droite	Right	Hacia la derecha
+Amplitude	Turn amount	Amplitud
+Durée	Duration	Duración
+Affectez la rotation rapide à un bouton pour activer ce geste.	Assign “Quick turn” to a button to enable this gesture.	Asigna «Giro rápido» a un botón para activar este gesto.
+Nombre de pas envoyés par la souris. L’angle dépend de la sensibilité du jeu.	Number of steps the mouse sends. The turn angle depends on the game’s sensitivity setting.	Número de pasos que envía el ratón. El ángulo de giro depende de la sensibilidad del juego.
+Un délai court accélère la rotation.	A shorter delay speeds up the turn.	Un retardo más corto acelera el giro.
+Installation non confirmée	Installation not confirmed	Instalación sin confirmar
+Si la souris ne répond plus, branchez-la en USB et ouvrez la récupération dans ATK HUB. Pour un récepteur, laissez-le branché seul. N’utilisez jamais le fichier d’un autre modèle.	If the mouse stops responding, connect it via USB and open recovery in ATK HUB. For a receiver, leave only that receiver plugged in. Never use a file for a different model.	Si el ratón deja de responder, conéctalo por USB y abre la recuperación en ATK HUB. Para un receptor, deja solo ese receptor conectado. Nunca uses un archivo de otro modelo.

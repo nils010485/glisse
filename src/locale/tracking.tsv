@@ -1,0 +1,24 @@
+Courbe de sensibilité dynamique invalide.	Invalid dynamic sensitivity curve.	Curva de sensibilidad dinámica no válida.
+Décalage du capteur hors limites (−100 à 100).	Sensor offset out of range (−100 to 100).	Desplazamiento del sensor fuera de rango (−100 a 100).
+Options de suivi incompatibles avec le profil lu.	Tracking options do not match the current profile.	Las opciones de seguimiento no coinciden con el perfil actual.
+Sensibilité dynamique	Dynamic sensitivity	Sensibilidad dinámica
+Adapter les DPI à la vitesse	Adjust DPI with speed	Ajustar los DPI según la velocidad
+À 1×, la sensibilité reste celle du palier DPI actif.	At 1×, sensitivity matches the active DPI stage.	A 1×, se mantiene la sensibilidad del nivel de DPI activo.
+Centre du capteur	Sensor center point	Punto central del sensor
+Décalage virtuel	Virtual offset	Desplazamiento virtual
+Déplacez le point de suivi par rapport à votre prise en main. À zéro, il est centré.	Move the tracking point to suit your grip. Zero centers it.	Ajusta el punto de seguimiento a tu agarre. El cero lo centra.
+Multiplicateur en fonction de la vitesse	Sensitivity multiplier by speed	Multiplicador de sensibilidad según la velocidad
+Vitesse de la souris	Mouse speed	Velocidad del ratón
+Multiplicateur	Multiplier	Multiplicador
+Point {}	Point {}	Punto {}
+Point de la courbe	Curve point	Punto de la curva
+La sensibilité augmente régulièrement avec la vitesse.	Sensitivity rises steadily with speed.	La sensibilidad aumenta de manera uniforme con la velocidad.
+Accélération dès le départ, puis palier à 1,5×.	Acceleration starts immediately and levels off at 1.5×.	La aceleración empieza de inmediato y se estabiliza en 1,5×.
+Les mouvements lents restent à 1×, puis la sensibilité passe à 1,5×.	Slow movements stay at 1×, then sensitivity jumps to 1.5×.	Los movimientos lentos se mantienen en 1× y luego la sensibilidad sube a 1,5×.
+Faites glisser un point ou ajustez ses valeurs. Vitesse : 0 à 250. Multiplicateur : 0,10× à 6×.	Drag a point or edit its values. Speed: 0 to 250. Multiplier: 0.10× to 6×.	Arrastra un punto o edita sus valores. Velocidad: 0 a 250. Multiplicador: 0,10× a 6×.
+Classique	Classic	Clásica
+Naturelle	Natural	Natural
+Saut	Jump	Salto
+X · Gauche → droite	X · Left → right	X · Izquierda → derecha
+Y · Arrière → avant	Y · Back → front	Y · Atrás → delante
+Recentrer	Recenter	Volver al centro

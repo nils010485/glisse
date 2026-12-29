@@ -1,0 +1,14 @@
+Délai de déclenchement hors limites (0 à 20 ms).	Trigger delay out of range (0 to 20 ms).	Retardo de activación fuera del intervalo de 0 a 20 ms.
+Délai de confirmation de la molette invalide.	Invalid scroll confirmation time.	Tiempo de confirmación de la rueda no válido.
+Options de clic ou de molette incompatibles avec la souris.	Click or wheel settings are incompatible with this mouse.	Los ajustes de clic o de la rueda no son compatibles con este ratón.
+Mode des boutons modifié depuis la lecture.	Button mode has changed since the last read.	El modo de los botones ha cambiado desde la última lectura.
+Déclenchement rapide (Fast Trigger)	Fast Trigger	Activación rápida (Fast Trigger)
+Activez un bouton pour régler son anti-rebond séparément.	Turn on Fast Trigger for a button to set its own debounce time.	Activa Fast Trigger en un botón para ajustar su tiempo antirrebote por separado.
+Gestes de la souris	Mouse gestures	Gestos del ratón
+Raccourci DPI	DPI shortcut	Atajo de DPI
+Maintenez les deux boutons latéraux pendant 3 s pour changer de palier DPI.	Hold both side buttons for 3 seconds to switch DPI stages.	Mantén pulsados los dos botones laterales durante 3 s para cambiar de nivel de DPI.
+{} : délai de déclenchement	{}: trigger delay	{}: retardo de activación
+{} : Fast Trigger	{}: Fast Trigger	{}: Fast Trigger
+Délai de confirmation de la molette	Scroll confirmation time	Tiempo de confirmación de la rueda
+Filtre de la molette (BHop)	Scroll wheel filter (BHop)	Filtro de la rueda (BHop)
+Le premier cran est ignoré. Un second cran dans le délai choisi lance le défilement.	The first notch is ignored. Move the wheel one more notch within the selected time to scroll.	Se ignora el primer paso de la rueda. Gírala un paso más dentro del tiempo elegido para desplazarte.

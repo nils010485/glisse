@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.glisseapp.Glisse</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Glisse</name>
+  <developer id="io.github.nils010485">
+    <name>Glisse contributors</name>
+    <name xml:lang="fr">Contributeurs de Glisse</name>
+    <name xml:lang="es">Colaboradores de Glisse</name>
+  </developer>
+  <url type="homepage">https://github.com/nils010485/glisse</url>
+  <summary>Configure ATK mice</summary>
+  <summary xml:lang="fr">Configurer les souris ATK</summary>
+  <summary xml:lang="es">Configurar ratones ATK</summary>
+  <description>
+    <p>Adjust sensitivity, polling rate and button assignments. Switch between onboard profiles and check the battery level over USB or with the 2.4 GHz receiver.</p>
+    <p xml:lang="fr">Réglez la sensibilité, la fréquence et les boutons. Changez de profil embarqué et consultez la charge de la batterie par USB ou avec le récepteur 2,4 GHz.</p>
+    <p xml:lang="es">Ajusta la sensibilidad, la frecuencia de sondeo y los botones. Cambia de perfil integrado y consulta el nivel de batería por USB o con el receptor de 2,4 GHz.</p>
+    <p>Glisse is an unofficial application. It runs without a system service.</p>
+    <p xml:lang="fr">Glisse est une application non officielle qui fonctionne sans service système.</p>
+    <p xml:lang="es">Glisse es una aplicación no oficial que funciona sin un servicio del sistema.</p>
+  </description>
+  <launchable type="desktop-id">io.github.glisseapp.Glisse.desktop</launchable>
+  <categories>
+    <category>Settings</category>
+    <category>HardwareSettings</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+</component>

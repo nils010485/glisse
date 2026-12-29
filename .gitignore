@@ -1,0 +1,30 @@
+# Build outputs, packages and local copies of ATK HUB
+/target/
+/dist/
+*.exe
+*.msi
+*.AppImage
+*.rpm
+*.deb
+*.pdb
+
+# Local tools and caches
+/.plasma/
+/.idea/
+/.vscode/
+__pycache__/
+*.py[cod]
+*.rs.bk
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12

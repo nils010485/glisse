@@ -1,0 +1,19 @@
+<svg width="504" height="258" viewBox="0 0 168 86" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="face" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e4ecfc"/></linearGradient>
+  <linearGradient id="blue" x2=".36" y2="1"><stop stop-color="#6cafff"/><stop offset="1" stop-color="#2e67fc"/></linearGradient>
+  <linearGradient id="side"><stop stop-color="#9baed4"/><stop offset=".12" stop-color="#cfddf7"/><stop offset=".88" stop-color="#c4d2ec"/><stop offset="1" stop-color="#94a5ce"/></linearGradient>
+  <radialGradient id="shadow"><stop stop-color="#285dbe" stop-opacity=".26"/><stop offset="1" stop-color="#285dbe" stop-opacity="0"/></radialGradient>
+ </defs>
+ <ellipse cx="84" cy="66" rx="83" ry="19" fill="url(#shadow)"/>
+ <g transform="translate(10 19) rotate(-8 33 25)">
+  <rect x="0" y="4" width="72" height="48" rx="11" fill="url(#side)"/>
+  <rect x="2" y="0" width="68" height="45" rx="10" stroke="#c5d5ed" fill="url(#face)"/>
+  <path d="M26 18a6 6 0 1 0 0 9m5-12v11q0 3 3 3m-6-10h6m4 10V19m0 4q2-4 5-4m4-4v14" fill="none" stroke="#344e80" stroke-width="2.3" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(94 12) rotate(9 29 24)">
+  <rect x="0" y="5" width="57" height="49" rx="12" fill="#234ad6"/>
+  <rect x="1.5" width="54" height="47" rx="11" fill="url(#blue)" stroke="#98caff"/>
+  <path d="M25 14 39 23.5 25 33Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+ </g>
+</svg>

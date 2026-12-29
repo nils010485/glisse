@@ -1,0 +1,13 @@
+Package: glisse
+Version: @VERSION@-1
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: Glisse contributors <107209841+nils010485@users.noreply.github.com>
+Homepage: https://github.com/nils010485/glisse
+Installed-Size: @SIZE@
+Depends: libgtk-4-1 (>= 4.16), libglib2.0-0t64 (>= 2.80), libgdk-pixbuf-2.0-0, libcairo2, librsvg2-common, libc6 (>= @GLIBC@), libgcc-s1, udev
+Description: unofficial settings utility for ATK mice
+ Adjust sensitivity, polling rate, button assignments and profiles
+ over USB or with the 2.4 GHz receiver. Includes a udev rule for the
+ configuration interface of the mouse and receiver.

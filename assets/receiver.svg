@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 84 84">
+ <defs>
+  <linearGradient id="steel" x1="0" y1=".2" x2="1" y2=".55">
+   <stop stop-color="#839bc3"/><stop offset=".09" stop-color="#bed2ed"/><stop offset=".25" stop-color="#f3f8ff"/><stop offset=".51" stop-color="#a9bfdf"/><stop offset=".78" stop-color="#7a91b8"/><stop offset="1" stop-color="#d9e7ff"/>
+  </linearGradient>
+  <linearGradient id="fold" x2=".95" y2=".3">
+   <stop stop-color="#7e95ba"/><stop offset=".23" stop-color="#435676"/><stop offset=".65" stop-color="#667fa8"/><stop offset="1" stop-color="#192540"/>
+  </linearGradient>
+  <linearGradient id="side">
+   <stop stop-color="#4868ac"/><stop offset=".06" stop-color="#253c6b"/><stop offset=".27" stop-color="#121d36"/><stop offset=".33" stop-color="#38518b"/><stop offset=".42" stop-color="#142243"/><stop offset=".76" stop-color="#070e22"/><stop offset=".95" stop-color="#101b3b"/><stop offset="1" stop-color="#254789"/>
+  </linearGradient>
+  <linearGradient id="satin" x2="1" y2=".32">
+   <stop stop-color="#1e3158"/><stop offset=".08" stop-color="#657da9"/><stop offset=".22" stop-color="#435c8b"/><stop offset=".56" stop-color="#233964"/><stop offset=".87" stop-color="#122442"/><stop offset="1" stop-color="#294985"/>
+  </linearGradient>
+  <linearGradient id="lip" x2=".86" y2=".65">
+   <stop stop-color="#f4fbff"/><stop offset=".4" stop-color="#869ed4"/><stop offset=".75" stop-color="#2a417b"/><stop offset="1" stop-color="#548afd"/>
+  </linearGradient>
+  <linearGradient id="led">
+   <stop stop-color="#2445f0"/><stop offset=".28" stop-color="#278dff"/><stop offset=".34" stop-color="#85eeff"/><stop offset=".8" stop-color="#53bbff"/><stop offset="1" stop-color="#434cff"/>
+  </linearGradient>
+  <path id="seam" d="M20.2 50.2L35.1 63.6Q38.4 66.5 43.1 63.9L76.9 45.5Q79 44.4 79 42.8" fill="none"/>
+  <g id="socket">
+   <rect width="8.5" height="7.6" rx=".9" fill="#0a1223" stroke="#eff9ff" stroke-width=".65"/>
+   <path d="M.4 6V.5H8V2H2V6Z" fill="#425575"/>
+  </g>
+ </defs>
+ <path d="M4 24V36Q4 38 6 40L28 60V45Z" fill="url(#fold)" stroke="#99b1d6" stroke-width=".6"/>
+ <path d="M5 36L25 54M7 32L19 43" stroke="#9db2cf" stroke-width=".65" opacity=".55"/>
+ <g transform="matrix(.835 -.455 .72 .65 4 24)">
+  <rect width="39" height="36" rx="1.3" fill="url(#steel)" stroke="#d5e7ff"/>
+  <path d="M1 1H38M1 2V31" stroke="#fff" opacity=".72" fill="none"/>
+  <use href="#socket" x="5.1" y="7.4"/><use href="#socket" x="25.4" y="7.4"/>
+  <path d="M1 30H38" stroke="#283558" stroke-width="1.5" opacity=".65"/>
+ </g>
+ <path d="M19.9 44.8L79.3 39V54.8Q79.3 58 76 60L43 78Q38 81 34.2 77.5L21.5 66Q19.9 64.5 19.9 61Z" fill="url(#side)" stroke="#182e5b" stroke-width=".65"/>
+ <path d="M21 63L35 75.6Q38 78.6 43 75.9L76.4 57.7Q78 56.9 78.9 55" stroke="#568dff" opacity=".51" fill="none"/>
+ <use href="#seam" stroke="#071329" stroke-width="4.7"/>
+ <use href="#seam" stroke="#125aff" stroke-width="7" opacity=".45"/>
+ <use href="#seam" stroke="#227aff" stroke-width="3.5"/>
+ <use href="#seam" stroke="url(#led)" stroke-width="1.7"/>
+ <g transform="matrix(.835 -.455 .72 .65 18.5 44.5)">
+  <rect width="50" height="28" rx="5.3" fill="url(#satin)" stroke="url(#lip)" stroke-width="1.15"/>
+  <path d="M3 2Q4 1 7 1H43" stroke="#eef7ff" stroke-opacity=".48" fill="none"/>
+  <g fill="#a2cbff" transform="translate(18 11) skewX(-23)">
+   <rect width="3.4" height="8" rx="1"/><rect x="5.5" y="-3" width="3.4" height="11" rx="1"/><rect x="11" y="-6" width="3.4" height="14" rx="1"/>
+  </g>
+ </g>
+</svg>

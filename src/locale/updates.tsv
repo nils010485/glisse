@@ -1,0 +1,8 @@
+Publication GitHub de Glisse non valide.	Invalid Glisse release on GitHub.	Versión de Glisse no válida en GitHub.
+Le fichier ou le dossier de mise à jour n’est pas sûr.	The update file or directory is unsafe.	El archivo o directorio de actualización no es seguro.
+La taille ou l’empreinte SHA-256 du fichier ne correspond pas.	The file size or SHA-256 digest does not match.	El tamaño del archivo o su huella SHA-256 no coincide.
+Les mises à jour ne sont pas configurées pour cette version.	Updates are not configured for this build.	Las actualizaciones no están configuradas para esta compilación.
+Le fichier de mise à jour pour cette installation est introuvable.	No update file was found for this installation.	No se encontró el archivo de actualización para esta instalación.
+L’empreinte SHA-256 de GitHub est absente ou non valide.	GitHub’s SHA-256 digest is missing or invalid.	Falta la huella SHA-256 de GitHub o no es válida.
+Dossier de téléchargements introuvable.	Downloads folder not found.	No se encontró la carpeta de descargas.
+Impossible de marquer le fichier comme provenant d’Internet.	Could not mark the file as downloaded from the Internet.	No se pudo marcar el archivo como descargado de Internet.

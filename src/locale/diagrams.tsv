@@ -1,0 +1,62 @@
+Guide de la sensibilité	Sensitivity guide	Guía de sensibilidad
+Guide des performances	Performance guide	Guía de rendimiento
+Guide des boutons	Button guide	Guía de botones
+Guide des macros	Macro guide	Guía de macros
+Guide des profils	Profile guide	Guía de perfiles
+Guide de la batterie	Battery guide	Guía de batería
+Guide de l’éclairage	Lighting guide	Guía de iluminación
+Guide des mises à jour	Update guide	Guía de actualizaciones
+Guide des préférences	Preferences guide	Guía de preferencias
+Rubrique	Topic	Tema
+Rubrique précédente	Previous topic	Tema anterior
+Rubrique suivante	Next topic	Tema siguiente
+Configurer	Configure	Configurar
+Lancer le test	Start test	Iniciar prueba
+Dessous	Underside	Debajo
+Couleur de la coque	Shell color	Color de la carcasa
+Couleur de la coque : {}	Shell color: {}	Color de la carcasa: {}
+Noir	Black	Negro
+Blanc	White	Blanco
+Rose	Rose	Rosa
+Illustration uniquement. Glisse mémorise ce choix pour ce modèle sans modifier l’éclairage RVB.	Illustration only. Glisse remembers your choice for this model without changing RGB lighting.	Solo para la ilustración. Glisse guarda tu elección para este modelo sin cambiar la iluminación RGB.
+Couleur de coque illisible : {e}	Could not read the shell color: {e}	No se pudo leer el color de la carcasa: {e}
+Afficher le schéma	Show diagram	Mostrar esquema
+Masquer le schéma	Hide diagram	Ocultar esquema
+Rejouer le schéma	Replay diagram	Repetir animación
+Suivi coupé	Tracking stops	Sin seguimiento
+Relevé du capteur	Sensor reading	Lectura del sensor
+Envoi USB	USB report	Informe USB
+Sans	Off	Sin
+Avec	On	Con
+Redressé	Straightened	Rectificado
+Geste incliné	Angled motion	Gesto inclinado
+Trajet corrigé	Corrected path	Trayecto corregido
+1,5×	1.5×	1,5×
+Centré	Centered	Centrado
+Avancé	Forward	Adelantado
+Rouge	Red	Rojo
+Vert	Green	Verde
+Bleu	Blue	Azul
+Voyant	Indicator	Indicador
+Voyant allumé	Light on	Luz encendida
+Pour le même geste, doubler les DPI double la distance parcourue à l’écran, à réglages du pointeur identiques. Diminuez-les si vous dépassez souvent votre cible.	For the same hand movement, doubling DPI doubles the distance traveled on screen with the same pointer settings. Lower it if you often overshoot your target.	Con los mismos ajustes del puntero, duplicar los DPI duplica la distancia recorrida en pantalla para un mismo gesto. Redúcelos si sueles pasarte del objetivo.
+X règle la vitesse horizontale, Y la verticale. Avec des valeurs différentes, un même geste en diagonale change de direction à l’écran. Relier les axes copie X sur Y.	X sets horizontal speed, Y sets vertical speed. With different values, a diagonal hand movement changes direction on screen. Linking the axes copies X to Y.	X ajusta la velocidad horizontal e Y la vertical. Con valores distintos, un gesto diagonal cambia de dirección en pantalla. Vincular los ejes copia X en Y.
+Chaque palier mémorise une sensibilité. Dupliquez le palier actif avec +, ajustez sa valeur puis associez « Cycle des DPI » à un bouton pour passer de l’un à l’autre.	Each stage stores a sensitivity. Use + to copy the active stage, adjust it, then assign DPI cycle to a button to switch between stages.	Cada nivel guarda una sensibilidad. Duplica el nivel activo con +, ajusta su valor y asigna el ciclo de DPI a un botón para cambiar de nivel.
+Chaque point représente un envoi USB. À 1 000 Hz, ils sont espacés de 1 ms au lieu de 2 ms à 500 Hz. Monter en fréquence sollicite davantage le processeur et la batterie.	Each dot is a USB report. At 1,000 Hz they are 1 ms apart instead of 2 ms at 500 Hz. Higher rates increase CPU load and battery use.	Cada punto es un informe USB. A 1000 Hz se envían cada 1 ms en vez de cada 2 ms a 500 Hz. Las frecuencias más altas aumentan el uso del procesador y de la batería.
+Au-delà de cette hauteur, la souris ne suit plus le tapis. Choisissez une valeur basse si le curseur bouge quand vous la soulevez, ou plus haute si le suivi se coupe trop tôt.	Above this height, the mouse stops tracking the surface. Choose a lower setting if the cursor moves as you lift the mouse, or a higher one if tracking stops too soon.	Por encima de esta altura, el ratón deja de seguir la superficie. Elige un valor bajo si el cursor se mueve al levantar el ratón, o uno más alto si el seguimiento se corta antes de tiempo.
+Le capteur photographie la surface plus souvent dans les modes rapides. Cela peut réduire le délai de suivi, sans modifier les DPI ni la fréquence USB. Standard préserve la batterie.	In faster modes the sensor takes more pictures of the surface. This can reduce tracking delay without changing DPI or the USB polling rate. Standard saves battery power.	En los modos rápidos el sensor toma más imágenes de la superficie. Esto puede reducir el retardo sin cambiar los DPI ni la frecuencia USB. El modo estándar ahorra batería.
+Motion Sync cale les relevés du capteur juste avant les envois USB. Le suivi devient plus régulier, parfois au prix d’un léger délai. Désactivez-le si vous privilégiez la réactivité.	Motion Sync times sensor readings to occur just before each USB report. Tracking is more consistent, but there may be a slight delay. Turn it off if you prioritize responsiveness.	Motion Sync sincroniza las lecturas del sensor justo antes de cada informe USB. El seguimiento es más regular, aunque puede añadir un ligero retardo. Desactívalo si priorizas la rapidez de respuesta.
+Une trajectoire presque droite est redressée. C’est pratique pour tracer une ligne, mais la correction peut masquer une petite diagonale volontaire quand vous visez.	Nearly straight paths are straightened. This helps when drawing lines, but may hide a slight diagonal movement you intended while aiming.	Endereza las trayectorias casi rectas. Es útil para dibujar líneas, pero al apuntar puede ocultar un pequeño movimiento diagonal intencionado.
+Le filtre atténue les petites oscillations sans redresser toute la courbe. Essayez-le si le pointeur tremble à haute sensibilité. Coupez-le si les gestes fins semblent amortis.	The filter smooths small oscillations without straightening the entire curve. Try it if your pointer jitters at high sensitivity. Turn it off if fine movements feel dampened.	El filtro suaviza las pequeñas oscilaciones sin enderezar toda la curva. Pruébalo si el puntero tiembla con una sensibilidad alta. Desactívalo si atenúa demasiado los gestos finos.
+Ce mode renforce la liaison radio, pas la vitesse du curseur. Rapprochez d’abord le récepteur. Si les coupures persistent à distance, activez-le en échange d’un peu d’autonomie.	This mode boosts the radio link, not cursor speed. Move the receiver closer first. If you still get dropouts at a distance, enable it at the cost of some battery life.	Este modo refuerza la conexión inalámbrica, no la velocidad del cursor. Acerca primero el receptor. Si sigues notando cortes a distancia, actívalo a cambio de algo de autonomía.
+La rotation corrige une inclinaison constante de la main, même dans les courbes. Pour l’étalonner, tracez une ligne horizontale avec votre prise habituelle.	Rotation compensates for a consistent hand angle, even on curves. To calibrate it, draw a horizontal line using your usual grip.	La rotación compensa una inclinación constante de la mano, incluso en las curvas. Para calibrarla, traza una línea horizontal con tu agarre habitual.
+La vitesse du geste détermine le multiplicateur. À 800 DPI, 1× garde 800 DPI et 1,5× donne 1 200 DPI. En mode personnalisé, déplacez les points pour régler la transition.	Movement speed determines the multiplier. At 800 DPI, 1× keeps 800 DPI and 1.5× gives 1,200 DPI. In custom mode, move the points to adjust the transition.	La velocidad del gesto determina el multiplicador. A 800 DPI, 1× mantiene 800 DPI y 1,5× da 1200 DPI. En el modo personalizado, mueve los puntos para ajustar la transición.
+À rotation du poignet égale, un point de suivi plus éloigné du poignet parcourt un arc plus long. Déplacez le point par petits pas. Zéro rétablit le centre.	With the same wrist rotation, a tracking point farther from your wrist travels a longer arc. Move it in small steps. Zero restores the center.	Con el mismo giro de muñeca, un punto de seguimiento más alejado de ella recorre un arco más largo. Desplázalo poco a poco. El cero restablece el centro.
+Sélectionnez un palier puis une couleur. Cela ne change ni sa sensibilité ni le palier actif. Sans voyant réglable, la couleur sert de repère dans Glisse.	Select a stage, then a color. This changes neither sensitivity nor the active stage. Without an adjustable indicator, the color is a visual reference in Glisse.	Selecciona un nivel y luego un color. No cambia la sensibilidad ni el nivel activo. Si no hay indicador ajustable, el color sirve de referencia en Glisse.
+Après le #, chaque paire de caractères règle une composante : rouge, vert, puis bleu. 00 l’éteint et FF la pousse au maximum. Vous pouvez aussi coller un code à six chiffres.	After #, each pair of characters controls one channel: red, green, then blue. 00 is off and FF is full strength. You can also paste a six-digit code.	Después de #, cada par de caracteres controla un componente: rojo, verde y azul. 00 lo apaga y FF lo pone al máximo. También puedes pegar un código de seis dígitos.
+En mode fixe, le voyant garde la même intensité. En respiration, il s’éclaire puis s’atténue en boucle. Éteindre le voyant conserve les couleurs des paliers.	Steady keeps the same brightness. Breathing repeatedly fades the light in and out. Turning off the indicator preserves stage colors.	En modo fijo, la luz mantiene la misma intensidad. En respiración, sube y baja de forma cíclica. Apagar el indicador conserva los colores de los niveles.
+Choisissez l’information à afficher sur le récepteur : fréquence à la connexion, niveau de charge ou alerte de batterie faible. Ce voyant est indépendant des notifications du bureau.	Choose what to show on the receiver: polling rate on connection, charge level, or a low battery alert. This light is independent of desktop notifications.	Elige qué mostrar en el receptor: frecuencia al conectarse, nivel de carga o aviso de batería baja. Este indicador es independiente de las notificaciones del escritorio.
+L’effet lumineux appartient au récepteur. Changer de profil sur la souris ne le modifie pas. Pour choisir une couleur unique, utilisez Fixe ou Respiration.	The lighting effect belongs to the receiver. Switching mouse profiles will not change it. To pick a single color, choose Steady or Breathing.	El efecto de iluminación pertenece al receptor. Cambiar de perfil en el ratón no lo modifica. Para elegir un solo color, usa Fijo o Respiración.
+Après le délai choisi sans activité, seule la lumière du récepteur s’éteint. La veille de la souris se règle séparément dans Batterie.	After the selected idle time, only the receiver light turns off. Mouse sleep is set separately under Battery.	Tras el tiempo de inactividad elegido, solo se apaga la luz del receptor. El reposo del ratón se ajusta por separado en Batería.
+La luminosité règle la quantité de lumière émise, pas la teinte. Une intensité douce reste plus discrète dans une pièce sombre.	Brightness controls light output, not hue. A low setting is more discreet in a dark room.	El brillo ajusta la cantidad de luz, no el tono. Una intensidad suave resulta más discreta en una habitación oscura.
+La vitesse règle le nombre de cycles dans un même intervalle. Un rythme rapide répète l’effet plus souvent, sans augmenter sa luminosité maximale.	Speed sets how many cycles play over a given time. A faster setting repeats the effect more often without increasing its peak brightness.	La velocidad ajusta el número de ciclos en un mismo intervalo. Un ritmo rápido repite el efecto con mayor frecuencia sin aumentar su brillo máximo.

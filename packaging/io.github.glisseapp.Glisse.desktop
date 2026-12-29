@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Glisse
+GenericName=Mouse Settings
+GenericName[fr]=Réglages de la souris
+GenericName[es]=Configuración del ratón
+Comment=Configure ATK mice
+Comment[fr]=Configurer les souris ATK
+Comment[es]=Configurar ratones ATK
+Exec=glisse
+Icon=io.github.glisseapp.Glisse
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=ATK;mouse;DPI;buttons;profiles;battery;
+Keywords[fr]=ATK;souris;DPI;boutons;profils;batterie;
+Keywords[es]=ATK;ratón;DPI;botones;perfiles;batería;

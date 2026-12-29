@@ -1,0 +1,275 @@
+2,4 GHz	2.4 GHz	2,4 GHz
+ (en charge)	 (charging)	 (cargando)
+ATK {model} — {connection} ({path}) — firmware {firmware}\n{power}Profil {profile} : palier {active}/{count} — {x} × {y} DPI — {rate} Hz	ATK {model} — {connection} ({path}) — firmware {firmware}\n{power}Profile {profile}: stage {active}/{count} — {x} × {y} DPI — {rate} Hz	ATK {model} — {connection} ({path}) — firmware {firmware}\n{power}Perfil {profile}: nivel {active}/{count} — {x} × {y} DPI — {rate} Hz
+glisse [--status | --background]\n  --status       Lire les réglages sans ouvrir l’interface\n  --background   Démarrer dans la zone de notification	glisse [--status | --background]\n  --status       Read settings without opening the interface\n  --background   Start in the system tray	glisse [--status | --background]\n  --status       Leer los ajustes sin abrir la interfaz\n  --background   Iniciar en la bandeja del sistema
+Option inconnue : {other}	Unknown option: {other}	Opción desconocida: {other}
+Seuil de batterie invalide	Invalid battery threshold	Umbral de batería no válido
+Chemin de l’application non UTF-8	Application path is not valid UTF-8	La ruta de la aplicación no está en UTF-8
+Chemin incompatible avec le démarrage automatique	Path incompatible with autostart	Ruta incompatible con el inicio automático
+Batterie faible	Low battery	Batería baja
+Les notifications de batterie fonctionnent.	Battery notifications are working.	Las notificaciones de batería funcionan.
+Sensibilité	Sensitivity	Sensibilidad
+Performances	Performance	Rendimiento
+Boutons	Buttons	Botones
+Macros	Macros	Macros
+Profils	Profiles	Perfiles
+Batterie	Battery	Batería
+Préférences	Preferences	Preferencias
+Préférences illisibles : {e}	Could not read preferences: {e}	No se pudieron leer las preferencias: {e}
+Recherche…	Searching…	Buscando…
+Actualiser les réglages	Refresh settings	Actualizar ajustes
+Annuler	Cancel	Cancelar
+Appliquer	Apply	Aplicar
+Fenêtre de l’application	Application window	Ventana de la aplicación
+Changer de profil dans la mémoire de la souris	Switch onboard profiles	Cambiar de perfil en la memoria del ratón
+Appliquez ou annulez les modifications avant d’actualiser	Apply or cancel changes before refreshing	Aplica o cancela los cambios antes de actualizar
+Écriture et vérification…	Writing and verifying…	Escribiendo y verificando…
+Connexion ou profil modifié. Annulez pour relire la souris.	Connection or profile changed. Click Cancel to reload mouse settings.	Cambió la conexión o el perfil. Pulsa Cancelar para releer los ajustes del ratón.
+Modifications en attente	Pending changes	Cambios pendientes
+Configuration incompatible : {e:#}	Incompatible configuration: {e:#}	Configuración incompatible: {e:#}
+Configuration chargée, à appliquer	Configuration loaded but not yet applied	Configuración cargada, pendiente de aplicar
+Cette configuration est déjà active	This configuration is already active	Esta configuración ya está activa
+Changer de profil embarqué ?	Switch onboard profiles?	¿Cambiar de perfil en el ratón?
+La souris utilisera immédiatement les réglages du profil {}.	The mouse will immediately use the settings from profile {}.	El ratón usará de inmediato los ajustes del perfil {}.
+Changer	Switch	Cambiar
+Réduire l’anti-rebond ?	Reduce debounce time?	¿Reducir el tiempo antirrebote?
+Sous 4 ms, un seul clic peut être détecté deux fois.	Below 4 ms, a single click may register twice.	Por debajo de 4 ms, un solo clic puede registrarse dos veces.
+Réglages vérifiés sur la souris	Settings verified on the mouse	Ajustes verificados en el ratón
+{error:#}\n\nDes réglages peuvent avoir changé. Annulez puis actualisez pour relire la souris.	{error:#}\n\nSome settings may have changed. Click Cancel, then refresh to reload the mouse settings.	{error:#}\n\nPuede que hayan cambiado algunos ajustes. Pulsa Cancelar y luego actualiza para volver a leer los ajustes del ratón.
+Réessayer	Retry	Reintentar
+Quitter sans appliquer ?	Quit without applying changes?	¿Salir sin aplicar los cambios?
+Les modifications en attente seront perdues.	Pending changes will be lost.	Se perderán los cambios pendientes.
+Paliers DPI	DPI stages	Niveles de DPI
+Palier {}	Stage {}	Nivel {}
+Dupliquer le palier actif	Duplicate active stage	Duplicar el nivel activo
+Retirer le palier actif	Remove active stage	Eliminar el nivel activo
+Lier X et Y	Link X and Y	Vincular X e Y
+DPI X	X DPI	DPI X
+DPI Y	Y DPI	DPI Y
+Suivi	Tracking	Seguimiento
+Fréquence de rapport	Polling rate	Tasa de sondeo
+Distance de décrochage	Lift-off distance	Distancia de despegue
+Hauteur à laquelle le capteur cesse le suivi.	Height at which the sensor stops tracking.	Altura a la que el sensor deja de detectar el movimiento.
+Mode du capteur	Sensor mode	Modo del sensor
+Privilégie l’autonomie pour un usage quotidien.	Prioritizes battery life for everyday use.	Prioriza la autonomía para el uso diario.
+Augmente la fréquence de balayage pour plus de réactivité.	Increases the scan rate for faster response.	Aumenta la frecuencia de escaneo para responder más rápido.
+Réduit la latence au prix d’une autonomie plus courte.	Reduces latency at the cost of battery life.	Reduce la latencia a costa de la autonomía.
+Standard	Standard	Estándar
+Compétition	Competition	Competición
+Max	Max	Máx.
+Précision et liaison	Precision and connectivity	Precisión y conexión
+Motion Sync	Motion Sync	Motion Sync
+Synchroniser le capteur avec les rapports USB.	Sync the sensor with USB reports.	Sincronizar el sensor con los informes USB.
+Correction des angles	Angle snapping	Corrección de ángulos
+Redresser les mouvements presque rectilignes.	Correct small deviations from a straight line.	Corregir pequeñas desviaciones de la línea recta.
+Filtre anti-tremblement	Jitter filter	Filtro de vibraciones
+Lisser les petits mouvements à haute sensibilité.	Smooth out small movements at high sensitivity.	Suavizar los movimientos pequeños con sensibilidad alta.
+Longue portée	Long range	Largo alcance
+Renforcer la liaison sans fil. Consomme plus de batterie.	Boost the wireless signal. Uses more battery power.	Reforzar la señal inalámbrica. Consume más batería.
+Orientation	Orientation	Orientación
+Étalonner…	Calibrate…	Calibrar…
+Rotation du capteur	Sensor rotation	Rotación del sensor
+Compenser l’inclinaison de la main.	Compensate for the angle of your hand.	Compensar la inclinación de la mano.
+Étalonner le capteur	Calibrate sensor	Calibrar el sensor
+Maintenez le clic et tracez une ligne horizontale d’au moins 180 pixels dans la zone, avec votre prise habituelle.	Hold the mouse as usual, then click and drag to draw a horizontal line at least 180 pixels long in the area.	Sujeta el ratón como de costumbre. Mantén pulsado el botón y traza en la zona una línea horizontal de al menos 180 píxeles.
+En attente du tracé	Waiting for you to draw a line	Esperando el trazado
+Utiliser cet angle	Use this angle	Usar este ángulo
+Continuez horizontalement…	Keep drawing horizontally…	Sigue trazando en horizontal…
+Angle proposé : {a}°	Suggested angle: {a}°	Ángulo sugerido: {a}°
+Clic de la molette	Wheel click	Clic de la rueda
+Latéral arrière	Rear side button	Botón lateral trasero
+Latéral avant	Front side button	Botón lateral delantero
+Sous la souris	Underside button	Botón inferior
+Affectations	Assignments	Asignaciones
+Clic principal protégé	Primary click is protected	El clic principal está protegido
+Modifier l’affectation	Edit assignment	Editar asignación
+Réponse des clics	Click response	Respuesta de los clics
+Anti-rebond	Debounce time	Tiempo antirrebote
+Un délai court peut provoquer des doubles clics involontaires.	A short delay may cause unintended double clicks.	Un retardo corto puede provocar dobles clics involuntarios.
+Tester…	Test…	Probar…
+Test des boutons	Button test	Prueba de botones
+Compter les clics, mesurer les intervalles et vérifier la molette.	Count clicks, measure intervals and test the scroll wheel.	Contar clics, medir intervalos y probar la rueda.
+Touche	Key	Tecla
+Position physique sur un clavier US.	Physical position on a US keyboard.	Posición física en un teclado estadounidense.
+Modificateurs	Modifiers	Modificadores
+Deux au maximum.	Up to two.	Dos como máximo.
+Commande	Command	Comando
+Un clic	Single click	Un clic
+Double clic	Double click	Doble clic
+Triple clic	Triple click	Triple clic
+Répétition	Repeat	Repetición
+Intervalle en ms	Interval in ms	Intervalo en ms
+Temps entre deux clics gauches.	Time between left clicks.	Tiempo entre clics con el botón izquierdo.
+Macro {}	Macro {}	Macro {}
+Nombre de répétitions	Number of repeats	Número de repeticiones
+Répétitions	Repeats	Repeticiones
+Aucune macro	No macros	No hay macros
+Créez une séquence dans la rubrique Macros.	Create a sequence in the Macros section.	Crea una secuencia en la sección Macros.
+Séquence	Sequence	Secuencia
+Lecture	Playback	Reproducción
+Choisir	Select	Seleccionar
+Souris	Mouse	Ratón
+Clavier	Keyboard	Teclado
+Média	Media	Multimedia
+Rafale	Burst	Ráfaga
+Macro	Macro	Macro
+Le raccourci existant est protégé car son format est inconnu.	The existing shortcut is protected because its format is unknown.	El atajo actual está protegido porque se desconoce su formato.
+Associez une touche à deux modificateurs au maximum.	Combine a key with up to two modifiers.	Combina una tecla con un máximo de dos modificadores.
+Mémoire de la souris	Onboard memory	Memoria del ratón
+Libre	Empty	Libre
+Protégé	Protected	Protegido
+Programmé	Programmed	Programado
+{} actions dans la séquence.	{} actions in the sequence.	{} acciones en la secuencia.
+Emplacement libre.	Empty slot.	Ranura libre.
+Format inconnu, protégé contre l’écriture.	Unknown format. Write-protected.	Formato desconocido. Protegido contra escritura.
+Créer…	Create…	Crear…
+Modifier…	Edit…	Editar…
+Choisissez un emplacement, composez une séquence puis affectez-la dans Boutons. L’écriture se fait uniquement avec Appliquer.	Choose a slot, create a sequence, then assign it under Buttons. Nothing is written to the mouse until you click Apply.	Elige una ranura, crea una secuencia y asígnala en Botones. La secuencia solo se guarda en el ratón al pulsar Aplicar.
+Appui complet	Press and release	Pulsar y soltar
+Enfoncer	Press	Pulsar
+Relâcher	Release	Soltar
+Ajouter à la séquence	Add to sequence	Añadir a la secuencia
+Séquence vide	Empty sequence	Secuencia vacía
+Choisissez une action, puis cliquez sur + pour l’ajouter.	Choose an action, then click + to add it.	Elige una acción y pulsa + para añadirla.
+{MAX_EVENTS} événements au maximum	Up to {MAX_EVENTS} events	Máximo de {MAX_EVENTS} eventos
+Terminer	Done	Listo
+Vérifiez la séquence	Check the sequence	Revisa la secuencia
+Molette vers le haut	Wheel up	Rueda hacia arriba
+Molette vers le bas	Wheel down	Rueda hacia abajo
+Inconnu	Unknown	Desconocido
+{action} : {key}	{action}: {key}	{action}: {key}
+{events} / {MAX_EVENTS} événements	{events} / {MAX_EVENTS} events	{events} / {MAX_EVENTS} eventos
+Monter	Move up	Subir
+Descendre	Move down	Bajar
+Supprimer	Delete	Eliminar
+Saisie au clavier	Record keystrokes	Grabar pulsaciones
+Ajoute les touches avec leurs délais réels.	Adds keystrokes with their original timing.	Añade las pulsaciones con sus intervalos reales.
+Arrêter	Stop	Detener
+Tapez la séquence ici. Échap pour terminer.	Type the sequence here. Press Esc to finish.	Teclea la secuencia aquí. Pulsa Esc para terminar.
+{total} / {MAX_EVENTS} événements	{total} / {MAX_EVENTS} events	{total} / {MAX_EVENTS} eventos
+Gauche	Left	Izquierdo
+Molette	Wheel	Rueda
+Droit	Right	Derecho
+Arrière	Back	Atrás
+Avant	Forward	Adelante
+Cliquez et faites défiler dans cette zone	Click and scroll in this area	Haz clic y gira la rueda en esta zona
+Molette   ↑  0      ↓  0	Wheel   ↑  0      ↓  0	Rueda   ↑  0      ↓  0
+Bouton	Button	Botón
+Appuis	Presses	Pulsaciones
+Relâchements	Releases	Liberaciones
+Appui le plus court	Shortest press	Pulsación más breve
+Intervalle minimal	Minimum interval	Intervalo mínimo
+Clics rapprochés	Rapid clicks	Clics rápidos
+Effacer les mesures	Clear measurements	Borrar mediciones
+Clics espacés de moins de	Click intervals under	Clics separados por menos de
+Le test mesure les événements reçus par cette fenêtre, après les réglages du bureau. Il ne modifie pas l’anti-rebond.	This test measures events received by this window after desktop settings are applied. It does not change the debounce time.	La prueba mide los eventos que recibe esta ventana tras aplicar los ajustes del escritorio. No cambia el tiempo antirrebote.
+Molette   ↑  {up}      ↓  {down}	Wheel   ↑  {up}      ↓  {down}	Rueda   ↑  {up}      ↓  {down}
+Choisissez un nom de 1 à {MAX_NAME} caractères, sur une seule ligne.	Choose a name between 1 and {MAX_NAME} characters long, all on one line.	Elige un nombre de 1 a {MAX_NAME} caracteres en una sola línea.
+Choisissez un fichier ordinaire.	Choose a regular file.	Elige un archivo normal.
+Fichier trop volumineux.	File too large.	El archivo es demasiado grande.
+Fichier JSON invalide ou incompatible	Invalid or incompatible JSON file	Archivo JSON no válido o incompatible
+Profil « {name} » invalide	Invalid profile “{name}”	El perfil «{name}» no es válido
+Échec de l’enregistrement des profils	Could not save profiles	No se pudieron guardar los perfiles
+Remplacer le profil « {name} » ?	Replace profile “{name}”?	¿Reemplazar el perfil «{name}»?
+Les réglages enregistrés sous ce nom seront remplacés.	The settings saved under this name will be replaced.	Se reemplazarán los ajustes guardados con este nombre.
+Remplacer	Replace	Reemplazar
+Profil enregistré	Profile saved	Perfil guardado
+Profil Glisse (JSON)	Glisse profile (JSON)	Perfil de Glisse (JSON)
+Exporter le profil	Export profile	Exportar perfil
+Importer un profil	Import profile	Importar perfil
+Choisissez un fichier local.	Choose a local file.	Elige un archivo local.
+Choisissez un autre fichier que la bibliothèque.	Choose a file other than the library file.	Elige un archivo distinto al de la biblioteca.
+Appliquez ou annulez les modifications avant de changer de profil.	Apply or cancel changes before switching profiles.	Aplica o cancela los cambios antes de cambiar de perfil.
+Changer de profil active ses réglages sur la souris après confirmation.	Once you confirm, the mouse will use the new profile’s settings.	Al confirmar el cambio, el ratón usará los ajustes del nuevo perfil.
+Sauvegarder sur cet ordinateur	Save to this computer	Guardar en este equipo
+Nom du profil	Profile name	Nombre del perfil
+Enregistrer	Save	Guardar
+Réglages actuels	Current settings	Ajustes actuales
+Modifications en attente incluses.	Includes pending changes.	Incluye los cambios pendientes.
+Importer…	Import…	Importar…
+Importation interrompue	Import interrupted	Importación interrumpida
+Depuis un fichier JSON	From a JSON file	Desde un archivo JSON
+Bibliothèque locale	Local library	Biblioteca local
+Aucun profil enregistré.	No saved profiles.	No hay perfiles guardados.
+Les réglages restent en brouillon jusqu’à ce que vous cliquiez sur « Appliquer ».	Settings stay in draft form until you click “Apply”.	Los ajustes se mantienen como borrador hasta que pulses «Aplicar».
+Bibliothèque indisponible : {error:#}	Library unavailable: {error:#}	Biblioteca no disponible: {error:#}
+Charger	Load	Cargar
+Exporter au format JSON	Export as JSON	Exportar como JSON
+Supprimer le profil	Delete profile	Eliminar perfil
+Charger le profil « {} » ?	Load profile “{}”?	¿Cargar el perfil «{}»?
+Les modifications non appliquées seront perdues.	Unapplied changes will be lost.	Se perderán los cambios sin aplicar.
+Supprimer le profil « {name} » ?	Delete profile “{name}”?	¿Eliminar el perfil «{name}»?
+Le brouillon et les réglages de la souris resteront inchangés.	The draft and mouse settings will not change.	El borrador y los ajustes del ratón no cambiarán.
+Profil introuvable.	Profile not found.	No se encontró el perfil.
+Profil supprimé	Profile deleted	Perfil eliminado
+Exportation interrompue	Export interrupted	Exportación interrumpida
+Profil exporté	Profile exported	Perfil exportado
+Charge complète	Fully charged	Carga completa
+Sur batterie	On battery	Usando la batería
+Zone de notification indisponible sur ce bureau	System tray unavailable on this desktop	La bandeja del sistema no está disponible en este escritorio
+La zone de notification a été déconnectée	The system tray was disconnected	Se ha desconectado la bandeja del sistema
+Non connectée	Not connected	Sin conexión
+Notifications du bureau indisponibles	Desktop notifications unavailable	Notificaciones de escritorio no disponibles
+Impossible d’envoyer la notification : {e:#}	Could not send notification: {e:#}	No se pudo enviar la notificación: {e:#}
+Échec de l’enregistrement : {e}	Could not save settings: {e}	No se pudieron guardar los ajustes: {e}
+Mise en veille	Sleep	Suspensión
+Veille de la souris	Mouse sleep	Suspensión del ratón
+Après une période d’inactivité.	After a period of inactivity.	Tras un periodo de inactividad.
+Veille du capteur	Sensor sleep	Suspensión del sensor
+Utiliser un délai indépendant.	Use a separate timeout.	Usar un tiempo de espera independiente.
+Notifications de batterie	Battery notifications	Notificaciones de batería
+Une alerte par décharge, jamais pendant la charge.	One alert per discharge cycle, never while charging.	Una alerta por ciclo de descarga, nunca durante la carga.
+Seuil d’alerte	Alert threshold	Umbral de alerta
+Envoyer un test	Send test	Enviar prueba
+Bannière du bureau	Desktop banner	Aviso del escritorio
+Sur votre écran, même quand Glisse est réduite.	On your screen, even when Glisse is minimized.	En pantalla, incluso con Glisse minimizada.
+Prioritaire et silencieuse en mode « Ne pas déranger ».	Priority banner, silent in Do Not Disturb mode.	Aviso prioritario y silencioso en modo «No molestar».
+Notification de test	Test notification	Notificación de prueba
+Batterie faible · {} %	Low battery · {}%	Batería baja · {} %
+Branchez votre souris pour la recharger.	Plug in your mouse to charge it.	Conecta el ratón para cargarlo.
+Les alertes restent actives après la fermeture de la fenêtre.	Alerts stay active after you close the window.	Las alertas siguen activas al cerrar la ventana.
+Pour garder les alertes en arrière-plan, activez la zone de notification et la réduction à la fermeture dans Préférences.	To keep alerts active in the background, enable “System tray” and “Minimize on close” in Preferences.	Para mantener las alertas en segundo plano, activa «Bandeja del sistema» y «Minimizar al cerrar» en Preferencias.
+Apparence	Appearance	Apariencia
+Système	System	Sistema
+Clair	Light	Claro
+Sombre	Dark	Oscuro
+Thème	Theme	Tema
+Animations	Animations	Animaciones
+Respecte la réduction des animations du système.	Respects the system’s reduced motion setting.	Respeta el ajuste del sistema para reducir las animaciones.
+En arrière-plan	Background	Segundo plano
+Zone de notification	System tray	Bandeja del sistema
+Afficher la batterie et les réglages dans la barre système.	Show battery level and settings in the system tray.	Mostrar el nivel de batería y los ajustes en la bandeja del sistema.
+Réduire à la fermeture	Minimize on close	Minimizar al cerrar
+Gardez les alertes actives. Quittez depuis l’icône.	Keep alerts active. Use the tray icon to quit.	Mantén las alertas activas. Usa el icono de la bandeja para salir.
+Ouvrir à la connexion	Open at login	Abrir al iniciar sesión
+Démarrage discret si la zone de notification est active.	Starts in the background if the system tray is enabled.	Se inicia en segundo plano si la bandeja del sistema está activa.
+À propos	About	Acerca de
+Micrologiciel {}	Firmware {}	Firmware {}
+Version {version} pour {os}	Version {version} for {os}	Versión {version} para {os}
+Pointeur GNOME	GNOME pointer	Puntero de GNOME
+Vitesse du pointeur	Pointer speed	Velocidad del puntero
+Par défaut	Default	Predeterminada
+Désactivée	Disabled	Desactivada
+Adaptative	Adaptive	Adaptativa
+Personnalisée	Custom	Personalizada
+Impossible de régler l’accélération : {e}	Could not set acceleration: {e}	No se pudo ajustar la aceleración: {e}
+Accélération du pointeur	Pointer acceleration	Aceleración del puntero
+Défilement naturel	Natural scrolling	Desplazamiento natural
+Mode gaucher	Left-handed mode	Modo para zurdos
+Ces réglages s’appliquent immédiatement à toutes les souris.	These settings apply immediately to all mice.	Estos ajustes se aplican de inmediato a todos los ratones.
+Bienvenue	Welcome	Bienvenido
+Choisissez la langue de Glisse.	Choose a language for Glisse.	Elige el idioma de Glisse.
+Continuer	Continue	Continuar
+À votre façon	Make it yours	A tu manera
+Vous pourrez modifier ces choix dans les préférences.	You can change these choices later in Preferences.	Podrás cambiar estas opciones en Preferencias.
+Garder Glisse dans la barre système après la fermeture.	Keep Glisse in the system tray when you close the window.	Mantener Glisse en la bandeja del sistema al cerrar la ventana.
+Recevoir une alerte à 20 % lorsque Glisse est ouvert.	Get an alert at 20% while Glisse is running.	Recibir un aviso al 20 % mientras Glisse esté en ejecución.
+Retour	Back	Atrás
+Échec de l’enregistrement	Could not save your settings	No se pudieron guardar los ajustes
+Langue	Language	Idioma
+Palier {} : {} DPI	Stage {}: {} DPI	Nivel {}: {} DPI
+Créer la macro {}	Create macro {}	Crear macro {}
+Ajoutez des touches, des clics et des délais, puis associez la séquence à un bouton.	Add keystrokes, clicks and delays, then assign the sequence to a button.	Añade teclas, clics y pausas, y asigna la secuencia a un botón.
+Vos profils apparaîtront ici	Your profiles will appear here	Tus perfiles aparecerán aquí
+Enregistrez les réglages actuels ou importez un profil.	Save your current settings or import a profile.	Guarda tus ajustes actuales o importa un perfil.
+,	.	,

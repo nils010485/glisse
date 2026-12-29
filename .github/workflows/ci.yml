@@ -1,0 +1,175 @@
+name: Glisse
+
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+
+permissions: {}
+
+jobs:
+  build:
+    if: github.event_name == 'pull_request' || !github.event.deleted
+    runs-on: ubuntu-24.04
+    container: rust:1.98.1-trixie@sha256:a8a5f0a1e5fe7dfe1d352591e4a1c7dd2c08fd70475cae872cf3458ba0df0546
+    timeout-minutes: 40
+    env:
+      GLISSE_REPOSITORY_ID: ${{ github.repository_id }}
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Toolchain and GTK
+        run: |
+          rustup component add clippy rustfmt
+          packaging/ci-deps.sh
+          apt-get install -y --no-install-recommends xvfb xauth fonts-dejavu-core dbus-daemon
+          pkg-config --print-errors --atleast-version=4.16 gtk4
+      - name: Formatting and lint
+        run: |
+          shellcheck installer.sh acces-usb.sh packaging/*.sh packaging/AppRun
+          cargo fmt --all -- --check
+          cargo clippy --locked --all-targets -- -D warnings
+      - name: Tests
+        run: cargo test --locked
+      - name: GTK navigation, languages and onboarding
+        env:
+          GLISSE_TEST_DEVICE: sim
+          GTK_A11Y: none
+          GDK_BACKEND: x11
+          GSK_RENDERER: cairo
+          GSETTINGS_BACKEND: memory
+          G_DEBUG: fatal-warnings
+        run: dbus-run-session -- xvfb-run -a -s '-screen 0 1440x960x24' cargo test --locked ui::tests::interface -- --ignored --exact
+      - name: Release binary
+        run: cargo build --locked --release --bin glisse
+      - name: Build, extract and check DEB, RPM and AppImage
+        run: |
+          args=()
+          if [[ $GITHUB_REF_TYPE == tag ]]; then
+            args+=(--tag "$GITHUB_REF_NAME")
+          fi
+          packaging/build.py --binary target/release/glisse "${args[@]}"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: glisse-linux-x86_64
+          path: dist/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+  windows:
+    if: github.event_name == 'pull_request' || !github.event.deleted
+    runs-on: windows-2025
+    timeout-minutes: 50
+    permissions:
+      contents: read
+    env:
+      GLISSE_REPOSITORY_ID: ${{ github.repository_id }}
+      RUSTUP_TOOLCHAIN: 1.98.1-x86_64-pc-windows-gnu
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Rust for MinGW
+        run: rustup toolchain install $env:RUSTUP_TOOLCHAIN --profile minimal --component clippy
+      - uses: msys2/setup-msys2@44f5200f40cc9c28b5d3fdc83540783f92d61f5e
+        with:
+          msystem: UCRT64
+          update: true
+          install: >-
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-pkgconf
+            mingw-w64-ucrt-x86_64-gtk4
+            mingw-w64-ucrt-x86_64-librsvg
+            mingw-w64-ucrt-x86_64-adwaita-icon-theme
+            mingw-w64-ucrt-x86_64-python
+            mingw-w64-ucrt-x86_64-nsis
+      - name: Build, test and package with NSIS
+        shell: msys2 {0}
+        run: |
+          set -euo pipefail
+          export PATH="$PATH:$(cygpath -u "$USERPROFILE")/.cargo/bin"
+          unset MINGW_CHOST
+          pkg-config --print-errors --atleast-version=4.16 gtk4
+          gdk-pixbuf-query-loaders --update-cache
+          target=x86_64-pc-windows-gnu
+          cargo clippy --locked --target "$target" --all-targets -- -D warnings
+          cargo test --locked --release --target "$target"
+          cargo build --locked --release --target "$target"
+          args=()
+          if [[ $GITHUB_REF_TYPE == tag ]]; then
+            args+=(--tag "$GITHUB_REF_NAME")
+          fi
+          python packaging/build_windows.py --prefix "$(cygpath -w /ucrt64)" "${args[@]}"
+          (cd dist && sha256sum --strict --check SHA256SUMS-windows)
+      - name: Test the installed application without MSYS2 in PATH
+        run: |
+          $setup = Get-Item dist/Glisse-*-windows-x86_64-setup.exe
+          $dir = "$env:LOCALAPPDATA\Programs\Glisse"
+          if (Test-Path $dir) { throw 'Existing installation' }
+          $env:PATH = "$env:SystemRoot\System32;$env:SystemRoot"
+          function Check-Exit($exe, $arg) {
+            $p = Start-Process -FilePath $exe -ArgumentList $arg -PassThru -Wait
+            if ($p.ExitCode -ne 0) { throw "$exe failed: $($p.ExitCode)" }
+          }
+          $link = Join-Path ([Environment]::GetFolderPath('Programs')) 'Glisse.lnk'
+          Check-Exit $setup.FullName '/S'
+          if (!(Test-Path $link)) { throw 'Missing Start menu shortcut' }
+          if ((Get-FileHash "$dir\LICENSE.txt").Hash -ne (Get-FileHash LICENSE).Hash) { throw 'License mismatch' }
+          Check-Exit "$dir\bin\glisse.exe" '--help'
+          Check-Exit "$dir\Uninstall.exe" '/S'
+          if ((Test-Path $dir) -or (Test-Path $link)) { throw 'Incomplete uninstall' }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: glisse-windows-x86_64
+          path: dist/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+  appimage:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: glisse-linux-x86_64
+      - name: Test on Ubuntu 24.04 without FUSE or system GTK 4.16
+        run: |
+          sha256sum --strict --check SHA256SUMS
+          set -- ./Glisse-*.AppImage
+          test "$#" -eq 1
+          chmod +x "$1"
+          "$1" --appimage-extract-and-run --help
+
+  release:
+    if: github.event_name == 'push' && github.ref_type == 'tag' && !github.event.deleted
+    needs: [appimage, windows]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: glisse-linux-x86_64
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: glisse-windows-x86_64
+      - name: Prepare a draft release from the tested files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum --strict --check SHA256SUMS SHA256SUMS-windows
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
+            --draft --verify-tag --generate-notes --title "Glisse $GITHUB_REF_NAME" \
+            glisse_*.deb glisse-*.rpm Glisse-*.AppImage glisse-*-x86_64-linux 70-atk-a9.rules SHA256SUMS \
+            Glisse-*-windows-x86_64-setup.exe SHA256SUMS-windows

@@ -1,0 +1,25 @@
+#!/bin/sh
+set -eu
+
+self=$(readlink -f -- "$0")
+APPDIR=${self%/*}
+usr=$APPDIR/usr
+export APPDIR
+export XDG_DATA_DIRS="$usr/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+export GTK_DATA_PREFIX="$usr"
+export TEXTDOMAINDIR="$usr/share/locale"
+export GIO_MODULE_DIR="$usr/lib/gio/modules"
+export GDK_PIXBUF_MODULEDIR="$usr/lib/pixbuf"
+unset GTK_PATH GTK_EXE_PREFIX GIO_EXTRA_MODULES GDK_PIXBUF_MODULE_FILE
+
+cache=$(mktemp "${TMPDIR:-/tmp}/glisse-pixbuf.XXXXXXXX")
+trap 'rm -f -- "$cache"' EXIT
+libs=$usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+LD_LIBRARY_PATH=$libs "$usr/bin/gdk-pixbuf-query-loaders" "$GDK_PIXBUF_MODULEDIR/libpixbufloader-svg.so" >"$cache"
+grep -q '^"svg"' "$cache"
+exec 3<"$cache"
+rm -f -- "$cache"
+trap - EXIT
+export GDK_PIXBUF_MODULE_FILE=/proc/self/fd/3
+export LD_LIBRARY_PATH="$libs"
+exec "$usr/bin/glisse" "$@"

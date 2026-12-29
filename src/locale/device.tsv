@@ -1,0 +1,187 @@
+Clic gauche	Left click	Clic izquierdo
+Clic droit	Right click	Clic derecho
+Clic central	Middle click	Clic central
+Précédent	Back	Atrás
+Suivant	Forward	Adelante
+Cycle des DPI	Cycle DPI	Alternar DPI
+Augmenter les DPI	Increase DPI	Subir DPI
+Réduire les DPI	Decrease DPI	Bajar DPI
+Défiler vers le haut	Scroll up	Desplazar arriba
+Défiler vers le bas	Scroll down	Desplazar abajo
+Défiler à gauche	Scroll left	Desplazar a la izquierda
+Défiler à droite	Scroll right	Desplazar a la derecha
+Désactivé	Disabled	Desactivado
+Profil 1	Profile 1	Perfil 1
+Profil 2	Profile 2	Perfil 2
+Profil 3	Profile 3	Perfil 3
+Profil 4	Profile 4	Perfil 4
+Cycle des profils	Cycle profiles	Alternar perfiles
+Bouton neutralisé	No action	Sin acción
+Double clic (50 ms)	Double-click (50 ms)	Doble clic (50 ms)
+Triple clic (50 ms)	Triple-click (50 ms)	Triple clic (50 ms)
+Rafale en maintenant (50 ms)	Burst while held (50 ms)	Ráfaga al mantener pulsado (50 ms)
+Une fois	Once	Una vez
+Pendant le maintien	While held	Mientras se mantenga pulsado
+Jusqu’au prochain appui sur ce bouton	Until pressed again	Hasta volver a pulsarlo
+Jusqu’au prochain appui sur un bouton	Until any button is pressed	Hasta pulsar cualquier botón
+Augmenter la luminosité	Brightness up	Subir brillo
+Réduire la luminosité	Brightness down	Bajar brillo
+Lecteur multimédia	Media player	Reproductor multimedia
+Arrêter la lecture	Stop playback	Detener reproducción
+Lecture / pause	Play / pause	Reproducir / pausar
+Piste précédente	Previous track	Pista anterior
+Piste suivante	Next track	Pista siguiente
+Couper / rétablir le son	Mute / unmute	Silenciar / activar sonido
+Augmenter le volume	Volume up	Subir volumen
+Réduire le volume	Volume down	Bajar volumen
+Messagerie	Email	Correo
+Accueil du navigateur	Browser home	Inicio del navegador
+Rechercher	Search	Buscar
+Actualiser	Refresh	Actualizar
+Favoris	Bookmarks	Favoritos
+Arrêter le chargement	Stop loading	Detener carga
+Page suivante	Browser forward	Página siguiente
+Page précédente	Browser back	Página anterior
+Calculatrice	Calculator	Calculadora
+Explorateur de fichiers	File manager	Gestor de archivos
+Maj	Shift	Mayús
+Entrée	Enter	Intro
+Échap	Esc	Esc
+Retour arrière	Backspace	Retroceso
+Espace	Space	Espacio
+Verr. maj	Caps Lock	Bloq Mayús
+Impr. écran	Print Screen	Impr Pant
+Arrêt défil.	Scroll Lock	Bloq Despl
+Pause	Pause	Pausa
+Insertion	Insert	Insert
+Début	Home	Inicio
+Page haut	Page Up	Re Pág
+Suppr.	Delete	Supr
+Fin	End	Fin
+Page bas	Page Down	Av Pág
+Verr. num	Num Lock	Bloq Num
+Pavé /	Numpad /	Num /
+Pavé *	Numpad *	Num *
+Pavé -	Numpad -	Num -
+Pavé +	Numpad +	Num +
+Pavé Entrée	Numpad Enter	Num Intro
+Pavé 1	Numpad 1	Num 1
+Pavé 2	Numpad 2	Num 2
+Pavé 3	Numpad 3	Num 3
+Pavé 4	Numpad 4	Num 4
+Pavé 5	Numpad 5	Num 5
+Pavé 6	Numpad 6	Num 6
+Pavé 7	Numpad 7	Num 7
+Pavé 8	Numpad 8	Num 8
+Pavé 9	Numpad 9	Num 9
+Pavé 0	Numpad 0	Num 0
+Pavé .	Numpad .	Num .
+Menu	Menu	Menú
+Ctrl gauche	Left Ctrl	Ctrl izq.
+Maj gauche	Left Shift	Mayús izq.
+Alt gauche	Left Alt	Alt izq.
+Super gauche	Left Super	Super izq.
+Ctrl droit	Right Ctrl	Ctrl der.
+Maj droite	Right Shift	Mayús der.
+Alt droit	Right Alt	Alt der.
+Super droit	Right Super	Super der.
+Multimédia inconnu	Unknown media key	Tecla multimedia desconocida
+Raccourci inconnu	Unknown shortcut	Atajo desconocido
+{} fois	{} times	{} veces
+Mode inconnu	Unknown mode	Modo desconocido
+Rafale en maintenant ({} ms)	Burst while held ({} ms)	Ráfaga al mantener pulsado ({} ms)
+Rafale × {} ({} ms)	Burst × {} ({} ms)	Ráfaga × {} ({} ms)
+Action	Action	Acción
+Touche HID inconnue : {}	Unknown HID key: {}	Tecla HID desconocida: {}
+Code clavier non reconnu	Unrecognized key code	Código de tecla no reconocido
+Compteur manquant	Missing event count	Falta el número de eventos
+Nombre d’événements invalide	Invalid event count	Número de eventos no válido
+Séquence tronquée ou corrompue	Truncated or corrupt sequence	Secuencia truncada o dañada
+Accord clavier invalide	Invalid key combination	Combinación de teclas no válida
+Modificateur invalide ou répété	Invalid or repeated modifier	Modificador no válido o repetido
+Commande multimédia inconnue	Unknown media command	Comando multimedia desconocido
+Touche absente	Missing key	Falta una tecla
+Raccourci non reconnu	Unrecognized shortcut	Atajo no reconocido
+Longueur de macro invalide	Invalid macro length	Longitud de macro no válida
+Délai de macro nul	Macro delay cannot be zero	El retardo de la macro no puede ser cero
+La molette ne se relâche pas	Scrolling has no release event	La rueda no admite la acción «Soltar»
+Touche de macro non prise en charge	Unsupported macro key	Tecla de macro no admitida
+Double appui sans relâchement	Pressed twice without releasing	Doble pulsación sin soltar
+Relâchement sans appui	Released without pressing	Se ha soltado sin pulsar
+Touches non relâchées dans la macro	Keys left pressed in the macro	Hay teclas sin soltar en la macro
+Plus de 70 événements (deux par cran de molette)	Over 70 events (two per wheel notch)	Más de 70 eventos (dos por paso de rueda)
+En-tête de macro inconnu	Unknown macro header	Cabecera de macro desconocida
+Cran de molette incomplet	Incomplete scroll step	Paso de rueda incompleto
+Type d’événement inconnu	Unknown event type	Tipo de evento desconocido
+Macro non réversible	Cannot re-encode the macro exactly	No se puede recodificar la macro sin cambios
+Emplacement inconnu protégé	Unknown slot is write-protected	Ranura desconocida protegida contra escritura
+Emplacement vide ou inconnu, effacement interdit	Cannot clear an empty or unknown slot	No se puede borrar una ranura vacía o desconocida
+Le clic principal doit rester sur le bouton gauche.	The left button must remain the primary button.	El botón izquierdo debe seguir siendo el principal.
+Raccourci non affecté au bouton {}	Shortcut not assigned to button {}	El atajo no está asignado al botón {}
+Numéro de macro invalide	Invalid macro number	Número de macro no válido
+Affectation non autorisée	Button assignment not allowed	Asignación de botón no permitida
+Taille de raccourci invalide	Invalid shortcut size	Tamaño de atajo no válido
+Boutons modifiés depuis la lecture	Button assignments changed since the last read	Las asignaciones han cambiado desde la última lectura
+M{} modifiée ou protégée	M{} has changed or is protected	M{} ha cambiado o está protegida
+Raccourci {} modifié ou protégé	Shortcut {} has changed or is protected	El atajo {} ha cambiado o está protegido
+M{} non confirmée	M{} not confirmed	No se ha confirmado M{}
+Raccourci {} non confirmé	Shortcut {} not confirmed	No se ha confirmado el atajo {}
+Options avancées incompatibles avec le profil lu.	Advanced options are incompatible with the loaded profile.	Las opciones avanzadas no son compatibles con el perfil cargado.
+Bloc de réglages avancés incomplet.	Incomplete advanced settings block.	Bloque de ajustes avanzados incompleto.
+Rotation du capteur hors limites (−30° à 30°).	Sensor rotation out of range (−30° to 30°).	Rotación del sensor fuera de rango (de −30° a 30°).
+Mode du capteur invalide	Invalid sensor mode	Modo del sensor no válido
+Délai de veille du capteur invalide.	Invalid sensor sleep timeout.	Tiempo de espera para la suspensión del sensor no válido.
+Mode longue portée non confirmé.	Long-range mode not confirmed.	No se ha confirmado el modo de largo alcance.
+Taille de lecture HID invalide	Invalid HID read size	Tamaño de lectura HID no válido
+Aucune réponse de la souris	No response from the mouse	El ratón no responde
+Réponse HID incomplète	Incomplete HID response	Respuesta HID incompleta
+Taille d’écriture HID invalide	Invalid HID write size	Tamaño de escritura HID no válido
+La souris n’a pas confirmé le réglage {}.	The mouse did not confirm setting {}.	El ratón no ha confirmado el ajuste {}.
+Réglage invalide à l’adresse {}.	Invalid setting at address {}.	Ajuste no válido en la dirección {}.
+DPI hors limites	DPI out of range	DPI fuera de rango
+Récepteur détecté. Réveillez la souris ou vérifiez son interrupteur.	Receiver detected. Wake the mouse or check its power switch.	Receptor detectado. Activa el ratón o comprueba el interruptor de encendido.
+Modèle non pris en charge (CID {}, MID {}).	Unsupported mouse (CID {}, MID {}).	Ratón no compatible (CID {}, MID {}).
+La souris ne correspond pas à l’identifiant USB.	The mouse does not match the USB ID.	El ratón no coincide con el identificador USB.
+Type de connexion non pris en charge.	Unsupported connection type.	Tipo de conexión no compatible.
+Ce profil appartient à un autre modèle de souris.	This profile is for a different mouse model.	Este perfil es para otro modelo de ratón.
+Cette souris n’a pas de bouton inférieur.	This mouse has no bottom button.	Este ratón no tiene botón inferior.
+État de la souris invalide	Invalid mouse status	Estado del ratón no válido
+Profil modifié pendant la lecture.	Profile changed during the read.	El perfil ha cambiado durante la lectura.
+Numéro de profil invalide.	Invalid profile number.	Número de perfil no válido.
+Changement de profil indisponible.	Profile switching is unavailable.	No se puede cambiar de perfil.
+Changement de profil non confirmé. Actualisez la souris.	Profile change not confirmed. Refresh the mouse settings.	Cambio de perfil sin confirmar. Actualiza los ajustes del ratón.
+Le profil ou les réglages ont changé depuis la lecture.	The profile or settings have changed since the last read.	El perfil o los ajustes han cambiado desde la última lectura.
+Réglages non confirmés. Actualisez pour vérifier.	Settings not confirmed. Refresh to check.	Ajustes sin confirmar. Actualiza para comprobarlos.
+Fréquence inconnue	Unknown polling rate	Frecuencia de sondeo desconocida
+Nombre de paliers invalide	Invalid number of DPI stages	Número de niveles de DPI no válido
+Palier actif invalide	Invalid active DPI stage	Nivel de DPI activo no válido
+État du capteur invalide	Invalid sensor state	Estado del sensor no válido
+DPI invalides	Invalid DPI values	Valores de DPI no válidos
+Fréquence invalide	Invalid polling rate	Frecuencia de sondeo no válida
+Valeurs du capteur non reconnues	Unrecognized sensor values	Valores del sensor no reconocidos
+Délai de veille invalide	Invalid sleep timeout	Tiempo de espera para la suspensión no válido
+Interfaces HID Linux indisponibles	Linux HID interfaces unavailable	Interfaces HID de Linux no disponibles
+Interfaces HID Windows indisponibles	Windows HID interfaces unavailable	Interfaces HID de Windows no disponibles
+Branchez votre souris ATK ou son récepteur USB.	Plug in your ATK mouse or its USB receiver.	Conecta tu ratón ATK o su receptor USB.
+Accès USB refusé. Installez 70-atk-a9.rules dans /etc/udev/rules.d/, rechargez les règles puis rebranchez la souris ou le récepteur.	USB access denied. Install 70-atk-a9.rules in /etc/udev/rules.d/, reload the rules and reconnect the mouse or receiver.	Acceso USB denegado. Instala 70-atk-a9.rules en /etc/udev/rules.d/, recarga las reglas y vuelve a conectar el ratón o el receptor.
+Accès USB refusé. Rebranchez la souris ou le récepteur. Si le problème persiste, vérifiez la règle 70-atk-a9.rules.	USB access denied. Reconnect the mouse or receiver. If the problem persists, check the 70-atk-a9.rules file.	Acceso USB denegado. Vuelve a conectar el ratón o el receptor. Si el problema persiste, comprueba la regla 70-atk-a9.rules.
+Impossible d’ouvrir le périphérique USB	Cannot open the USB device	No se puede abrir el dispositivo USB
+Connexion modifiée. Actualisez la souris.	Connection changed. Refresh the mouse settings.	La conexión ha cambiado. Actualiza los ajustes del ratón.
+Souris déjà utilisée par une autre instance	Another instance is already using the mouse	Otra instancia ya está usando el ratón
+Échec de l’envoi USB	USB write failed	Error de escritura USB
+Envoi USB incomplet	Incomplete USB write	Escritura USB incompleta
+Erreur lors de l’attente de la réponse USB	Error waiting for a USB response	Error al esperar la respuesta USB
+Pas de réponse. Bougez la souris ou vérifiez le câble.	No response. Move the mouse or check the cable.	Sin respuesta. Mueve el ratón o comprueba el cable.
+Souris déconnectée	Mouse disconnected	Ratón desconectado
+Échec de la lecture USB	USB read failed	Error de lectura USB
+Réponse HID corrompue	Corrupt HID response	Respuesta HID dañada
+Commande inattendue	Unexpected command	Comando inesperado
+Commande {} refusée (code {})	Command {} rejected (code {})	Comando {} rechazado (código {})
+Souris indisponible	Mouse unavailable	Ratón no disponible
+Batterie : {} %	Battery: {}%	Batería: {} %
+En charge	Charging	Cargando
+Profil {}	Profile {}	Perfil {}
+Sans fil 2,4 GHz	2.4 GHz wireless	Inalámbrico 2,4 GHz
+USB filaire	Wired USB	USB con cable
+Ouvrir Glisse	Open Glisse	Abrir Glisse
+Quitter	Quit	Salir
